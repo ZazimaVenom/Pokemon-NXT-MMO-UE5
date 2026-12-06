@@ -1,34 +1,18 @@
 # Pokémon NXT for Unreal Engine 5.8
 
-**Version 0.5.1** fixes the Unreal 5.8 layout test compile error and both field-coordinate warnings. See the [build fix notes](Docs/UPDATE_0_5_1.md) for details.
-
-## Apply the hotfix to a complete 0.5.0 installation
-
-Close Unreal and the game. Extract the hotfix ZIP directly into the project’s `Plugins` folder, merge `PokemonNXT`, and replace matching files. Keep the existing assets, project Content and Saved folders. Double-click `Plugins/PokemonNXT/RebuildPlugin.cmd` and let both compilation and world repair finish. The full source archives already include this fix.
-
-## Presentation features
-
-The 0.5.0 update brings upright trainer names, automatic colour correction for sprite imports, unlit map materials, a 60 FPS ceiling, redesigned native menus and a large, GBA-inspired battle screen. See [the release notes](Docs/UPDATE_0_5_0.md) for controls, verification steps and artwork limitations.
-
-## Full source installation
-
-Download **Part 1 and Part 2** of the full source package. Extract both ZIPs into the same destination and merge the two `PokemonNXT` folders. These are standard ZIPs and each needs to be extracted. Part 1 includes both C++ modules, configuration, data, tools, artwork and most audio files. Part 2 contains the Johto music collection. Both are required. No previous version or other asset packs are needed.
-
-## Install the full source in an existing project
-
-1. Close Unreal Editor and the running game. Move the old `Plugins/PokemonNXT` folder to a backup location outside the project. Leave the project’s `Content` and `Saved` folders in place.
-2. Extract **both ZIPs** directly into the project's `Plugins` folder. Confirm the path is `Plugins/PokemonNXT/PokemonNXT.uplugin`. If you customised the plugin configuration, copy your settings across from the backup before building.
-3. Double-click `Plugins/PokemonNXT/RebuildPlugin.cmd`. It builds the Win64 Development Editor target and then repairs generated content. A DLL rebuild alone skips the texture and material changes. Allow time and disk space for the first pass to back up and rewrite affected packages.
-4. Wait for the success message and check the reported texture counts. The tool prints the path to `WorldRepair.json`. Backups go to `Saved/PokemonNXTRepairBackups`. If verification fails, review the report and the adjacent Unreal log before starting the game.
-5. Open MainMenu and choose **Play > Standalone Game**. Host or log in and join the world. Update both hosts and clients before testing multiplayer.
-
-This source release requires UE 5.8, Visual Studio C++ build tools and the Windows SDK. Local source, artwork and portable logic checks passed. The Windows build, Unreal import, live rendering and multiplayer tests still need to run in Unreal.
-
 ## Host your game
 
 Enter an account name and password, then choose **Host & create account** the first time. Use **Host & play** for an existing account. Account names have 3–24 letters, numbers, underscores or hyphens; `nxtbot` names are reserved. Passwords have 10–128 characters. The host does not need to fill in a server address.
 
 Choose Kanto/Johto, a starter and Red/Leaf appearance, then **Join public world**. Your computer runs the listen server while you play. Accounts, progress and administration remain on this computer. The host menu includes **Save host accounts** and the local administration panel. **Escape** closes the current panel or opens the world menu. The HUD keeps **Save & leave** for the host and **Leave game** for remote players available even while profile updates arrive.
+
+## Screenshots
+
+<img width="3840" height="2080" alt="PokemonInUnrealEngine5_2" src="https://github.com/user-attachments/assets/2c5a8ebe-502a-453b-9579-9101e2942ff1" />
+
+<img width="3840" height="2080" alt="PokemonInUnrealEngine5" src="https://github.com/user-attachments/assets/780314fd-a812-4b3a-8434-29731c174751" />
+
+<img width="3840" height="2080" alt="PokemonInUnrealEngine5_3" src="https://github.com/user-attachments/assets/09ec9e2e-c61d-477e-aa9b-790a4178cc3b" />
 
 ## Join someone else's game
 
@@ -76,15 +60,3 @@ Accounts and characters use rotating Unreal `.sav` snapshots in the host's `Save
 Gameplay uses standard Unreal packet transport. The account-response envelope does not encrypt all gameplay packets or independently authenticate the server's identity. See `Docs/ACCOUNT_SECURITY_AND_PERSISTENCE.md` for the exact behavior. Clients submit actions and cannot replace authoritative profiles, inventory or money with their own save files.
 
 Rivals retain current state only in `Saved/PokemonNXT/Rivals/current.json` and up to 50 bounded shard files. This update does not change those saves or the simulation settings.
-
-## Build and validate
-
-To run the complete Windows build, setup, two-client smoke test and Development packaging pipeline:
-
-```powershell
-.\PokemonNXT\Tools\BuildGame.ps1 -EngineRoot 'C:\Program Files\Epic Games\UE_5.8' -Project 'D:\Games\PokemonNXTGame\PokemonNXTGame.uproject'
-```
-
-The existing-project path uses the plugin already installed in that project. Use `-Destination` instead of `-Project` for a new empty project. A dedicated server target is optional and requires an engine installation that supports it; host-and-play does not require a dedicated server.
-
-See `Docs/BUILD_GAME.md`, `Docs/LiveAcceptance.md` and `Docs/ACCEPTANCE_TESTS.md`. The supplied older JSON reports and versioned update notes record earlier source checks; they are not proof that this update was built or played in Unreal. Run fresh native tests and host/client checks on Windows.
