@@ -21,6 +21,11 @@ foreach($requiredFile in @($editorCmd,$editor)) { if(!(Test-Path -LiteralPath $r
 $pluginManifest=Join-Path $projectDirectory 'Plugins\PokemonNXT\Content\Data\import_manifest.json'
 if(!(Test-Path -LiteralPath $pluginManifest)) { throw 'Install the complete PokemonNXT plugin in the project Plugins folder first.' }
 
+. (Join-Path $PSScriptRoot 'EnsureGameTarget.ps1')
+. (Join-Path $PSScriptRoot 'WindowsGameBuild.ps1')
+if (@(Get-Process -Name 'UnrealEditor','UnrealEditor-Cmd' -ErrorAction SilentlyContinue).Count) { throw 'Close Unreal Editor before preparing the game project.' }
+$gameTarget=Ensure-NXTGameTarget -Project $projectPath
+
 # This builds UHT/C++ and demands all real native Automation tests before import.
 & (Join-Path $PSScriptRoot 'ValidateUnreal.ps1') -EngineRoot $enginePath -Project $projectPath
 if($LASTEXITCODE -ne 0) { throw 'Native Unreal validation did not succeed; setup stopped.' }
@@ -42,6 +47,7 @@ if($report.status -cne 'PASS' -or $report.setup_completed -ne $true -or $report.
         $report.native_materials_verified -ne $true -or $report.material_shaders_verified -ne $true -or $report.map_render_assets_verified -ne $true -or $report.imported_packages -ne $expectedPackages -or $report.map_actors -ne $manifest.maps.Count) {
  throw "Generated game content did not pass verification. Inspect $reportPath"
 }
+Set-NXTGamePackaging -Project $projectPath -GameTarget $gameTarget
 Write-Host "PASS: native tests passed and Unreal verified $expectedPackages imported packages, including $expectedTextures color textures, material graphs/shaders and $($manifest.maps.Count) maps with render assets."
 Write-Host "Evidence: $reportPath"
 Write-Host 'Rendering, actual multiplayer play and capacity acceptance still require the checks in Docs/ACCEPTANCE_TESTS.md.'

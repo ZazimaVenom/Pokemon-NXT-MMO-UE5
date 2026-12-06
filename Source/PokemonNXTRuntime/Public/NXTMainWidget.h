@@ -138,6 +138,7 @@ private:
  class UTextBlock* Text(class UPanelWidget* Parent,const FString& Value,int32 Size=18,FLinearColor Color=FLinearColor(.82f,.88f,.96f));
  class UNXTActionButton* Button(class UPanelWidget* Parent,const FString& Label,const FString& Action,const FString& Argument=TEXT(""));
  class UEditableTextBox* Input(class UPanelWidget* Parent,const FString& Hint,const FString& Initial,bool Password=false);
+ void SchedulePackageProbe();
  void Menu(class UPanelWidget* Parent);
  void Lobby(class UPanelWidget* Parent);
  void Game(class UCanvasPanel* Canvas);

@@ -53,7 +53,12 @@ try {
     }
     $version = Get-Content -LiteralPath $versionPath -Raw | ConvertFrom-Json
     if ($version.MajorVersion -ne 5 -or $version.MinorVersion -ne 8) { throw 'Select an Unreal Engine 5.8 installation.' }
-    if ([string]::IsNullOrWhiteSpace($EditorTarget)) { $EditorTarget = [IO.Path]::GetFileNameWithoutExtension($projectPath) + 'Editor' }
+    if ([string]::IsNullOrWhiteSpace($EditorTarget)) {
+        $editorFiles=@(Get-ChildItem -LiteralPath (Join-Path $projectDirectory 'Source') -Recurse -File -Filter '*.Target.cs' |
+            Where-Object { [IO.File]::ReadAllText($_.FullName) -match '\bType\s*=\s*(?:UnrealBuildTool\s*\.\s*)?TargetType\s*\.\s*Editor\b' })
+        if ($editorFiles.Count -ne 1) { throw 'Expected one project Editor target. Use -EditorTarget to select it.' }
+        $EditorTarget=$editorFiles[0].Name -replace '\.Target\.cs$',''
+    }
     if ($EditorTarget -notmatch '^[A-Za-z_][A-Za-z0-9_]*$') { throw 'EditorTarget must be a C++ target name, without a path or .Target.cs extension.' }
     if ([string]::IsNullOrWhiteSpace($OutputRoot)) { $OutputRoot = Join-Path $projectDirectory 'Saved\Automation\PokemonNXT' }
     $runName = [DateTime]::UtcNow.ToString('yyyyMMddTHHmmssfffZ') + '_' + [Guid]::NewGuid().ToString('N')

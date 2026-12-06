@@ -40,7 +40,7 @@ def main():
         raise RuntimeError('Missing source or Johto music files.')
     seen, reports = set(), []
     for index, group in enumerate(parts, 1):
-        archive = output / f'PokemonNXT-UE5.8-v0.5.1-Full-Source-Part{index}.zip'
+        archive = output / f'PokemonNXT-UE5.8-v0.5.2-Full-Source-Part{index}.zip'
         with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED, compresslevel=2, allowZip64=True) as z:
             for p in sorted(group):
                 z.write(p, (Path('PokemonNXT') / p.relative_to(root)).as_posix())

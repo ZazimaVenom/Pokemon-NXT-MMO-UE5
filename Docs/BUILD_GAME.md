@@ -6,7 +6,7 @@ and Development packaging into one fail-fast command. **This pipeline has not
 been executed in the authoring environment.** Unreal Engine 5.8, Windows and its
 supported C++ toolchain must already be installed.
 
-Extract the complete plugin ZIP first. For a new project:
+For an existing project, see [Windows source rebuild](UPDATE_0_5_2.md) for the direct packaging command. For a new project, extract both full source ZIPs to the same folder, then run the following command.
 
 ```powershell
 .\PokemonNXT\Tools\BuildGame.ps1 -EngineRoot 'C:\Program Files\Epic Games\UE_5.8' -Destination 'D:\Games\PokemonNXTGame'
@@ -21,8 +21,7 @@ targets, copies the plugin, then runs:
 3. A loopback listen host plus two separate game clients, with fresh disposable
    accounts and real authentication, movement, replication, chat, duel, trade,
    save and relogin operations. See `LiveAcceptance.md` for exact assertions.
-4. A cooked Development client package. It requires UAT success and a matching
-   executable plus packaged content container before accepting this stage.
+4. A cooked Development game package followed by a launch check. The matching game executable must create the login form, load the world data, return the unique marker and exit successfully.
 
 Add `-DedicatedServer` to package the server too. The selected Unreal installation
 must support server targets. This does not start a public host or change network
@@ -37,7 +36,7 @@ If a stage fails, fix its reported problem and resume the existing project:
 ```
 
 The existing-project path uses the plugin already installed in that project. It
-does not overwrite it with another copy. To install this update first, close the
+uses the existing project plugin and prepares permanent Game and Editor targets for a content-only project. To install this update first, close the
 editor and copy the updated plugin into that project's `Plugins/PokemonNXT` folder.
 Remove the plugin's old `Binaries` and `Intermediate` folders before rebuilding.
 Setup preserves valid imported assets/maps and verifies them again.
@@ -62,7 +61,7 @@ For a failed build, share only the failing stage log and `build-summary.json`
 after checking them for private paths/data. Never share SaveGames or credentials.
 
 A passing pipeline establishes only the listed build/import/smoke/package steps.
-It does not execute the resulting packaged client, judge UI/art/audio quality,
+It does not judge UI/art/audio quality,
 test public DNS or a second machine, prove all source gameplay paths, perform
 adversarial security/crash injection, or establish 100-player/5,000-rival
 six-hour capacity. Those remaining gates are in `ACCEPTANCE_TESTS.md`.

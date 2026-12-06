@@ -1,7 +1,7 @@
 {
   "FileVersion": 3,
-  "Version": 12,
-  "VersionName": "0.5.1",
+  "Version": 13,
+  "VersionName": "0.5.2",
   "FriendlyName": "Pokemon NXT",
   "Description": "Pokémon NXT for UE 5.8. Native multiplayer, pixel-art rendering, screen-space trainer labels and a full battle interface.",
   "Category": "Games",

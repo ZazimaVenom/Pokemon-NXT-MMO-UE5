@@ -104,7 +104,7 @@ UNXTActionButton::UNXTActionButton(const FObjectInitializer& ObjectInitializer):
 UNXTWorldClickButton::UNXTWorldClickButton(const FObjectInitializer& ObjectInitializer):Super(ObjectInitializer){InitIsFocusable(false);}
 void UNXTActionButton::Pressed(){if(OwnerScreen)OwnerScreen->Dispatch(Action,Argument);}
 TSharedRef<SWidget> UNXTMainWidget::RebuildWidget(){if(!WidgetTree)WidgetTree=NewObject<UWidgetTree>(this);if(!WidgetTree->RootWidget)WidgetTree->RootWidget=WidgetTree->ConstructWidget<UCanvasPanel>();Refresh();return Super::RebuildWidget();}
-void UNXTMainWidget::NativeConstruct(){Super::NativeConstruct();if(auto* PC=Cast<ANXTPlayerController>(GetOwningPlayer());PC&&!PC->IsJoined())GetGameInstance()->GetSubsystem<UNXTAudioSubsystem>()->PlayTitle();Refresh();}
+void UNXTMainWidget::NativeConstruct(){Super::NativeConstruct();if(auto* PC=Cast<ANXTPlayerController>(GetOwningPlayer());PC&&!PC->IsJoined())GetGameInstance()->GetSubsystem<UNXTAudioSubsystem>()->PlayTitle();Refresh();SchedulePackageProbe();}
 UTextBlock* UNXTMainWidget::Text(UPanelWidget* Parent,const FString& Value,int32 Size,FLinearColor Color)
 {
  using namespace NXTUITheme;

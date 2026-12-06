@@ -87,8 +87,8 @@ try {
     # existing plugin is a separate file replacement, never a silent overwrite.
     $installedPlugin=Join-Path $projectDirectory 'Plugins\PokemonNXT'
     $installedTools=Join-Path $installedPlugin 'Tools'
-    foreach ($scriptName in @('SetupProject.ps1','RunLiveAcceptance.ps1','PackageGame.ps1')) {
-        if (!(Test-Path -LiteralPath (Join-Path $installedTools $scriptName) -PathType Leaf)) { throw "Installed plugin is incomplete or older than this pipeline: $scriptName. Merge all three updated parts into the project's Plugins/PokemonNXT folder first." }
+    foreach ($scriptName in @('SetupProject.ps1','RunLiveAcceptance.ps1','PackageGame.ps1','WindowsGameBuild.ps1','EnsureGameTarget.ps1')) {
+        if (!(Test-Path -LiteralPath (Join-Path $installedTools $scriptName) -PathType Leaf)) { throw "Installed plugin is incomplete or older than this pipeline: $scriptName. Merge both full source ZIPs into the project's Plugins/PokemonNXT folder first." }
     }
     Copy-Item -LiteralPath (Join-Path $installedPlugin 'PokemonNXT.uplugin') -Destination (Join-Path $runDirectory 'PokemonNXT.uplugin')
     Invoke-BuildStage '02-compile-test-import' (Join-Path $installedTools 'SetupProject.ps1') @('-EngineRoot',$enginePath,'-Project',$projectPath) 420
@@ -100,6 +100,10 @@ try {
         if ($kind -eq 'Server') { $arguments+='-DedicatedServer' }
         Invoke-BuildStage ('04-package-'+$kind.ToLowerInvariant()) (Join-Path $installedTools 'PackageGame.ps1') $arguments $PackageTimeoutMinutes
         $target=[IO.Path]::GetFileNameWithoutExtension($projectPath)
+        if ($kind -eq 'Client') {
+            . (Join-Path $installedTools 'EnsureGameTarget.ps1')
+            $target=Ensure-NXTGameTarget -Project $projectPath
+        }
         if ($kind -eq 'Server') { $target+='Server' }
         $executables=@(Get-ChildItem -LiteralPath $packageRoot -Recurse -File -Filter "$target.exe")
         $containers=@(Get-ChildItem -LiteralPath $packageRoot -Recurse -File | Where-Object { $_.Extension -in @('.pak','.utoc') })
@@ -113,12 +117,12 @@ finally {
         Write-BuildJson (Join-Path $runDirectory 'build-summary.json') ([ordered]@{
             schema=1; status=$status; project=$projectPath; completedUtc=[DateTime]::UtcNow.ToString('o')
             stages=$stages.ToArray(); artifacts=$artifacts.ToArray(); failure=$failure
-            scope='Editor build, native automation, asset setup, three-process loopback smoke and Development packaging only'
+            scope='Editor build, native automation, asset setup, three-process loopback smoke, Development packaging and packaged main-menu startup'
             notVerified=@('packaged executable gameplay','rendered UI and audio quality','public internet/DNS connectivity','full gameplay playthrough parity','100-player capacity','six-hour 5000-rival soak','adversarial security and real filesystem fault injection')
         })
     }
 }
 if ($failure) { [Console]::Error.WriteLine("FAIL: $failure"); if($runDirectory){Write-Host "Evidence: $runDirectory"}; exit 1 }
-Write-Host "PASS: build, native tests, content setup, real three-process smoke and Development packaging completed. Output: $runDirectory"
+Write-Host "PASS: build, native tests, content setup, real three-process smoke, Development packaging and client menu startup completed. Output: $runDirectory"
 Write-Host 'Packaged play, public network, visual/audio and capacity acceptance still require the remaining documented tests.'
 exit 0

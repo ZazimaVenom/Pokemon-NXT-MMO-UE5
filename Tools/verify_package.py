@@ -173,7 +173,16 @@ def verify_sources(audit, root):
         audit.require(descriptor.get('CanContainContent') is True, 'Plugin must contain content')
         audit.require(str(descriptor.get('EngineVersion', '')).startswith('5.8.'), 'Plugin descriptor does not target UE5.8')
         mods = descriptor.get('Modules', [])
-        audit.require(any(m.get('Type') == 'Runtime' for m in mods), 'Missing Runtime module')
+        runtime = 'PokemonNXTRuntime'
+        audit.require(any(m.get('Type') == 'Runtime' and m.get('Name') == runtime for m in mods), 'Missing PokemonNXTRuntime descriptor')
+        cpp = root/'Source'/runtime/'Private'/(runtime+'.cpp')
+        audit.require(cpp.is_file() and bool(re.search(r'IMPLEMENT_MODULE\s*\(\s*FPokemonNXTRuntimeModule\s*,\s*PokemonNXTRuntime\s*\)', cpp.read_text(encoding='utf-8'))), 'Missing runtime registration')
+        templates = root/'Tools/Templates/Host'
+        for filename, token in (('GameHost.Build.cs.in', '"PokemonNXTRuntime"'), ('GameHost.cpp.in','IMPLEMENT_PRIMARY_GAME_MODULE'), ('Target.cs.in', 'ExtraModuleNames.Add("@MODULE@")')):
+            template = templates/filename
+            audit.require(template.is_file() and token in template.read_text(encoding='utf-8'), f'Incomplete game host template {filename}')
+        for filename in ('PackageWindows.cmd', 'RebuildPlugin.cmd', 'Tools/EnsureGameTarget.ps1', 'Tools/WindowsGameBuild.ps1', 'Tools/PackageGame.ps1', 'Source/PokemonNXTRuntime/Private/NXTPackageProbe.cpp'):
+            audit.require((root/filename).is_file(), f'Missing Windows source build component {filename}')
         audit.require(any(m.get('Type') == 'Editor' for m in mods), 'Missing Editor module')
         for module in mods:
             name = module.get('Name', '')
@@ -218,7 +227,7 @@ def main():
     verify_sources(audit, root)
     source_hash = hashlib.sha256()
     for p in sorted(root.rglob('*')):
-        if p.is_file() and p.suffix in ('.h', '.cpp', '.cs', '.uplugin', '.ini', '.ps1', '.py'):
+        if p.is_file() and p.suffix in ('.h', '.cpp', '.cs', '.uplugin', '.ini', '.ps1', '.py', '.in', '.cmd'):
             source_hash.update(p.relative_to(root).as_posix().encode('utf-8')+b'\0'+p.read_bytes()+b'\0')
     result = {'kind':'static_source_and_data_integrity', 'passed':not audit.errors,
               'source_revision_sha256':source_hash.hexdigest(),

@@ -72,7 +72,7 @@ def main():
                   pngs_checked=len(pngs), art_bounds_checked=len(bounds), fallback_species=sorted(missing_art),
                   label_layout=names, reports=reports, unreal_build_executed=False,
                   unreal_rendering_executed=False, frame_time_measured=False)
-    (ROOT / 'Docs/PRESENTATION_TESTS_0_5_1.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
+    (ROOT / 'Docs/PRESENTATION_TESTS_0_5_2.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
 
 
 if __name__ == '__main__':

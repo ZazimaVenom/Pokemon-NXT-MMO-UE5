@@ -7,6 +7,9 @@ Close Unreal Editor and copy the complete fixed PokemonNXT folder into the
 project's Plugins folder first. Double-click RebuildPlugin.cmd, or drag the
 project's .uproject onto it. It builds and repairs generated world render assets.
 Requires installed UE5.8 and its supported Visual Studio C++/Windows SDK toolchain.
+Adds C++ Game and Editor source to a Blueprint-only host, keeps existing custom targets,
+and sets packaging to build the selected Game target. Use -PackageWindows to also cook
+and test a fresh, separate Windows package. The old packaged game is never modified.
 Only this plugin's generated Binaries and Intermediate directories are removed.
 Valid textures and unrelated actors are retained. Modified textures and generated maps/materials
 are backed up before repair. Account saves are never removed.
@@ -17,12 +20,16 @@ param(
     [string]$EngineRoot,
     [string]$EditorTarget,
     [switch]$NoOpenEditor,
+    [switch]$PackageWindows,
+    [ValidateSet('Development','Shipping')][string]$Configuration='Development',
     [ValidateRange(1,720)][int]$BuildTimeoutMinutes=120,
     [ValidateRange(1,1440)][int]$RepairTimeoutMinutes=240
 )
 Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'UnrealCommandLine.ps1')
+. (Join-Path $PSScriptRoot 'EnsureGameTarget.ps1')
+. (Join-Path $PSScriptRoot 'WindowsGameBuild.ps1')
 
 function Select-ProjectFile {
     Add-Type -AssemblyName System.Windows.Forms
@@ -127,30 +134,29 @@ try {
     if (!(Test-Engine58 $EngineRoot)) { throw 'Select an installed Unreal Engine 5.8 folder containing Engine\Build\Build.version and the Win64 editor.' }
     $enginePath=(Resolve-Path -LiteralPath $EngineRoot).ProviderPath
     $buildScript=Join-Path $enginePath 'Engine\Build\BatchFiles\Build.bat'
+    if (@(Get-Process -Name 'UnrealEditor','UnrealEditor-Cmd' -ErrorAction SilentlyContinue).Count -gt 0) {
+        throw 'Close Unreal Editor and any UnrealEditor-Cmd process, then run RebuildPlugin.cmd again. No files were removed.'
+    }
+    # Content-only projects need a permanent native host before UBT selects a target.
+    $gameTarget=Ensure-NXTGameTarget -Project $projectPath -Configuration $Configuration
+    Write-Host "Win64 Game target: $gameTarget"
     if ([string]::IsNullOrWhiteSpace($EditorTarget)) {
         $targetFiles=@()
         $sourceDirectory=Join-Path $projectDirectory 'Source'
         if (Test-Path -LiteralPath $sourceDirectory -PathType Container) {
             $targetFiles=@(Get-ChildItem -LiteralPath $sourceDirectory -Filter '*.Target.cs' -File -Recurse |
-                Where-Object { (Get-Content -LiteralPath $_.FullName -Raw) -match 'Type\s*=\s*TargetType\s*\.\s*Editor\b' })
+                Where-Object { (Get-Content -LiteralPath $_.FullName -Raw) -match '\bType\s*=\s*(?:UnrealBuildTool\s*\.\s*)?TargetType\s*\.\s*Editor\b' })
         }
         if ($targetFiles.Count -eq 1) { $EditorTarget=$targetFiles[0].Name -replace '\.Target\.cs$','' }
         elseif ($targetFiles.Count -gt 1) { throw 'This project has several Editor targets. Run Tools\RebuildPlugin.ps1 with -EditorTarget followed by the intended target name.' }
         else {
-            $projectModules=$projectData.PSObject.Properties['Modules']
-            if ($null -ne $projectModules -and @($projectModules.Value).Count -gt 0) {
-                throw 'This C++ project has no identifiable Editor target in Source. Restore its Editor .Target.cs file, or pass -EditorTarget with the existing target name. The engine-only target will not be used for a C++ project.'
-            }
-            $EditorTarget='UnrealEditor' # A genuinely content-only project uses the engine Editor target.
+            throw 'This project has no identifiable Editor .Target.cs in Source. Supply its native Editor target with -EditorTarget.'
         }
     }
     if ($EditorTarget -notmatch '^[A-Za-z_][A-Za-z0-9_]*$') { throw 'EditorTarget must be a C++ target name without an extension or path.' }
     $buildArguments=@($buildScript,$EditorTarget,'Win64','Development',"-Project=$projectPath",'-WaitMutex','-NoHotReloadFromIDE','-NoUBTMakefiles','-NoEngineChanges')
     foreach ($argument in $buildArguments) {
         if ($argument -match '["%!^&|<>\r\n]') { throw 'Engine/project build paths may contain spaces, but not double quotes, %, !, ^, &, |, <, >, or newlines.' }
-    }
-    if (@(Get-Process -Name 'UnrealEditor','UnrealEditor-Cmd' -ErrorAction SilentlyContinue).Count -gt 0) {
-        throw 'Close Unreal Editor and any UnrealEditor-Cmd process, then run RebuildPlugin.cmd again. No files were removed.'
     }
     # Resolve every cleanup target and reject redirected directories before any removal.
     $cleanup=@()
@@ -197,12 +203,15 @@ try {
         $report.imported_packages -ne $expectedPackages -or $report.map_actors -ne $manifest.maps.Count) {
         throw "The world render repair did not pass verification. Inspect $reportPath and $repairLog"
     }
+    Set-NXTGamePackaging -Project $projectPath -GameTarget $gameTarget
     Write-Host 'SUCCESS: Updated plugin built; world map assets, generated sprite materials and shaders were repaired and verified.'
     Write-Host "Verified $expectedTextures color textures. Repaired $($report.repaired_color_textures) existing textures. Corrected $($report.corrected_normal_maps) normal-map classifications."
     Write-Host "Repair report: $reportPath"
     Write-Host 'Account saves and unrelated level actors were preserved.'
-    Write-Host 'Open MainMenu, choose Play > Standalone Game, enter your account details, then choose Host & play.'
-    if (!$NoOpenEditor) {
+    if ($PackageWindows) {
+        & (Join-Path $PSScriptRoot 'PackageGame.ps1') -EngineRoot $enginePath -Project $projectPath -Configuration $Configuration
+    } elseif (!$NoOpenEditor) {
+        Write-Host 'Game source and packaging settings are ready. Use Platforms > Windows > Package Project to build a fresh game.'
         $editor=Join-Path $enginePath 'Engine\Binaries\Win64\UnrealEditor.exe'
         Start-Process -FilePath $editor -ArgumentList (ConvertTo-UnrealCommandLine @($projectPath)) -WorkingDirectory $projectDirectory | Out-Null
     }
