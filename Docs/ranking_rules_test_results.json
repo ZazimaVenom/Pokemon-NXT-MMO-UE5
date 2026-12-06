@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cases": 23419,
+  "scope": "Actual portable C++ ranking, counters, page and cache-observation policy under UBSan; no Unreal execution.",
+  "platform": "Linux",
+  "sha256": {
+    "Source/PokemonNXTRuntime/Public/NXTRankingRules.h": "53cfef8a449290652e2b640a270147da2d182822051f41a46d12f92d69167ae5",
+    "Tools/tests/test_ranking_rules.cpp": "0111926044d91905e621050e5e7d57b42528ff5aaf056b614dde4e55684ddf32"
+  }
+}

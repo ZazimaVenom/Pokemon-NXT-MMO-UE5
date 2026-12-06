@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": 10125,
+  "scope": "Actual portable C++ authority/mask/bounds rules and production queue: detached copies, FIFO, overflow, causal depth across ticks, nonrecursive dispatch and teardown cancellation under UBSan; no UHT, Blueprint loading or Unreal callback execution.",
+  "sha256": {
+    "Source/PokemonNXTRuntime/Public/NXTExtensionRules.h": "016fad3c5e92d2a23439cc470661d91ba5550c9d5a11235c7a99ccbceea3cfe7",
+    "Tools/tests/test_extension_rules.cpp": "b6fec70f62c9fb6909dd788864e9ac617f21747540c56fbf42053b685deb6767"
+  }
+}

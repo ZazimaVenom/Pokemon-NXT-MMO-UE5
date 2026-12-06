@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "cases": 59832,
+  "header_sha256": "d7f357a5abf33778192338324b15977b501beca8e3564cc813faa394db9875df",
+  "source_sha256": "3177625b157c19f4c5fa0be1a69794b716264d692699d83668dd7cc27148316a",
+  "fixture_sha256": "bb68a545159914b4b387457fa112ec7789656bdc10a900781fe14f323782db11",
+  "ubsan": true,
+  "compile_warnings": "",
+  "stdout": "Compared 59832 authoritative movement cases against original source.\n",
+  "stderr": "",
+  "scope": "Compile actual native tile rules and compare immutable original-server results.\nCovers authored adjacent elevations,9-bit behaviors,Surf,cleared trees and blockers.\nDoes not execute Unreal actor replication,component rendering or the JSON adapter.\n"
+}

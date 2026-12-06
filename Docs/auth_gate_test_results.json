@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": 1138,
+  "scope": "Actual portable C++ host-console authority policy, content identity validation and bounded per-peer/global token-bucket rules under UBSan; no Unreal network, content stream hash or UHT execution.",
+  "sha256": {
+    "Source/PokemonNXTRuntime/Public/NXTAuthPolicy.h": "c9bc2921be03245a45d2ca328db25376b091318f10005f86f75006bf8e25e1a8",
+    "Tools/tests/test_auth_gate.cpp": "0d7f922ca5f3f6717dccb32c3b93dd268387b9739f2f1af78d5cf19ea99f7976"
+  }
+}

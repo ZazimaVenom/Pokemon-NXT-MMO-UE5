@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "Static cross-file contracts; this is deliberately not an Unreal compilation.\n\nFind missing/duplicate out-of-line UCLASS definitions (including generated RPC\nImplementation names), unresolved plugin-local includes, and root UI/controller\nmember accesses that refer to absent reflected profile/view fields. The scanner\nis scoped to this source layout; UHT/compiler/runtime remain required gates.\n",
+  "source_sha256": "1d1ae46513e0af2bad2633b4eabcd2113025041410eb4107e1f350913cdbc1fd",
+  "source_files": 122,
+  "unreal_classes": 36,
+  "declared_methods": 548,
+  "defined_methods": 548,
+  "checked_root_members": 89,
+  "issues": []
+}

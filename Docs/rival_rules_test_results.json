@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "Compile actual portable rival rules: scheduler, ranking, global budget, JSON framing.\nThis does not execute Unreal save APIs, rival tick orchestration, or a server soak.\n",
+  "header_sha256": "fa356278e7b3f68d1c535fdfba25f4d5f27d08e8bc9d4d6e0a7bb3b67af4255f",
+  "compile_warnings": "",
+  "stdout": "{\"checks\":15528,\"status\":\"PASS\"}\n",
+  "stderr": "",
+  "ubsan": true,
+  "checks": 15528
+}

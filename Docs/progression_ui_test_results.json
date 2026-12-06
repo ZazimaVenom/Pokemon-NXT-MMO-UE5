@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "standalone_status_cases": 72,
+  "source_learnset_next_move_cases": 21,
+  "experience_cases": 8,
+  "source_sha256": "87c8a0851b435f9d83546c33390470f19ce3f2a5bab1a164e489880f576d6bbf",
+  "reference_sha256": "8d404948bf4f45f2c82abccbb30cee8b73d91beb4754ae12524adb17d83f8bb9",
+  "scope": "Shipped portable C++ UI rules, original JavaScript-derived fixtures; no UMG/Unreal execution"
+}

@@ -1,0 +1,9 @@
+{
+  "target_regressions": 10,
+  "stale_view_regressions": 6,
+  "navigation_regressions": 11,
+  "battle_grid_cases": 9,
+  "viewport_cases": 360,
+  "passed": true,
+  "scope": "Shipped portable UI rules; UMG/Unreal not executed"
+}

@@ -1,0 +1,3269 @@
+{
+  "baseline": "0.6.12-alpha",
+  "status": "all published effect branches implemented; portable behavioral tests passed; Unreal adapter and packaged gameplay untested",
+  "publishedMoves": 361,
+  "publishedEffects": 198,
+  "supportedMoves": 361,
+  "supportedEffects": 198,
+  "nativeCoreSha256": "0c88ac1a489a992f611c6134f46bf8cd2d74c165c145c8ff1b751458f04dc505",
+  "moves": [
+    {
+      "id": 1,
+      "name": "Pound",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 2,
+      "name": "Karate Chop",
+      "effect": 43,
+      "effectName": "HIGH_CRITICAL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 3,
+      "name": "Doubleslap",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 4,
+      "name": "Comet Punch",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 5,
+      "name": "Mega Punch",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 6,
+      "name": "Pay Day",
+      "effect": 34,
+      "effectName": "PAY_DAY",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 7,
+      "name": "Fire Punch",
+      "effect": 4,
+      "effectName": "BURN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 8,
+      "name": "Ice Punch",
+      "effect": 5,
+      "effectName": "FREEZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 9,
+      "name": "Thunderpunch",
+      "effect": 6,
+      "effectName": "PARALYZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 10,
+      "name": "Scratch",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 11,
+      "name": "Vicegrip",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 12,
+      "name": "Guillotine",
+      "effect": 38,
+      "effectName": "OHKO",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 13,
+      "name": "Razor Wind",
+      "effect": 39,
+      "effectName": "RAZOR_WIND",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 14,
+      "name": "Swords Dance",
+      "effect": 50,
+      "effectName": "ATTACK_UP_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 15,
+      "name": "Cut",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 16,
+      "name": "Gust",
+      "effect": 149,
+      "effectName": "GUST",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 17,
+      "name": "Wing Attack",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 18,
+      "name": "Whirlwind",
+      "effect": 28,
+      "effectName": "ROAR",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 19,
+      "name": "Fly",
+      "effect": 155,
+      "effectName": "SEMI_INVULNERABLE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 20,
+      "name": "Bind",
+      "effect": 42,
+      "effectName": "TRAP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 21,
+      "name": "Slam",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 22,
+      "name": "Vine Whip",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 23,
+      "name": "Stomp",
+      "effect": 150,
+      "effectName": "FLINCH_MINIMIZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 24,
+      "name": "Double Kick",
+      "effect": 44,
+      "effectName": "DOUBLE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 25,
+      "name": "Mega Kick",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 26,
+      "name": "Jump Kick",
+      "effect": 45,
+      "effectName": "RECOIL_IF_MISS",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 27,
+      "name": "Rolling Kick",
+      "effect": 31,
+      "effectName": "FLINCH_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 28,
+      "name": "Sand-Attack",
+      "effect": 23,
+      "effectName": "ACCURACY_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 29,
+      "name": "Headbutt",
+      "effect": 31,
+      "effectName": "FLINCH_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 30,
+      "name": "Horn Attack",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 31,
+      "name": "Fury Attack",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 32,
+      "name": "Horn Drill",
+      "effect": 38,
+      "effectName": "OHKO",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 33,
+      "name": "Tackle",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 34,
+      "name": "Body Slam",
+      "effect": 6,
+      "effectName": "PARALYZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 35,
+      "name": "Wrap",
+      "effect": 42,
+      "effectName": "TRAP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 36,
+      "name": "Take Down",
+      "effect": 48,
+      "effectName": "RECOIL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 37,
+      "name": "Thrash",
+      "effect": 27,
+      "effectName": "RAMPAGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 38,
+      "name": "Double-Edge",
+      "effect": 198,
+      "effectName": "DOUBLE_EDGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 39,
+      "name": "Tail Whip",
+      "effect": 19,
+      "effectName": "DEFENSE_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 40,
+      "name": "Poison Sting",
+      "effect": 2,
+      "effectName": "POISON_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 41,
+      "name": "Twineedle",
+      "effect": 77,
+      "effectName": "TWINEEDLE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 42,
+      "name": "Pin Missile",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 43,
+      "name": "Leer",
+      "effect": 19,
+      "effectName": "DEFENSE_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 44,
+      "name": "Bite",
+      "effect": 31,
+      "effectName": "FLINCH_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 45,
+      "name": "Growl",
+      "effect": 18,
+      "effectName": "ATTACK_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 46,
+      "name": "Roar",
+      "effect": 28,
+      "effectName": "ROAR",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 47,
+      "name": "Sing",
+      "effect": 1,
+      "effectName": "SLEEP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 48,
+      "name": "Supersonic",
+      "effect": 49,
+      "effectName": "CONFUSE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 49,
+      "name": "Sonicboom",
+      "effect": 130,
+      "effectName": "SONICBOOM",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 50,
+      "name": "Disable",
+      "effect": 86,
+      "effectName": "DISABLE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 51,
+      "name": "Acid",
+      "effect": 69,
+      "effectName": "DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 52,
+      "name": "Ember",
+      "effect": 4,
+      "effectName": "BURN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 53,
+      "name": "Flamethrower",
+      "effect": 4,
+      "effectName": "BURN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 54,
+      "name": "Mist",
+      "effect": 46,
+      "effectName": "MIST",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 55,
+      "name": "Water Gun",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 56,
+      "name": "Hydro Pump",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 57,
+      "name": "Surf",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 58,
+      "name": "Ice Beam",
+      "effect": 5,
+      "effectName": "FREEZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 59,
+      "name": "Blizzard",
+      "effect": 5,
+      "effectName": "FREEZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 60,
+      "name": "Psybeam",
+      "effect": 76,
+      "effectName": "CONFUSE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 61,
+      "name": "Bubblebeam",
+      "effect": 70,
+      "effectName": "SPEED_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 62,
+      "name": "Aurora Beam",
+      "effect": 68,
+      "effectName": "ATTACK_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 63,
+      "name": "Hyper Beam",
+      "effect": 80,
+      "effectName": "RECHARGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 64,
+      "name": "Peck",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 65,
+      "name": "Drill Peck",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 66,
+      "name": "Submission",
+      "effect": 48,
+      "effectName": "RECOIL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 67,
+      "name": "Low Kick",
+      "effect": 196,
+      "effectName": "LOW_KICK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 68,
+      "name": "Counter",
+      "effect": 89,
+      "effectName": "COUNTER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 69,
+      "name": "Seismic Toss",
+      "effect": 87,
+      "effectName": "LEVEL_DAMAGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 70,
+      "name": "Strength",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 71,
+      "name": "Absorb",
+      "effect": 3,
+      "effectName": "ABSORB",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 72,
+      "name": "Mega Drain",
+      "effect": 3,
+      "effectName": "ABSORB",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 73,
+      "name": "Leech Seed",
+      "effect": 84,
+      "effectName": "LEECH_SEED",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 74,
+      "name": "Growth",
+      "effect": 13,
+      "effectName": "SPECIAL_ATTACK_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 75,
+      "name": "Razor Leaf",
+      "effect": 43,
+      "effectName": "HIGH_CRITICAL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 76,
+      "name": "Solarbeam",
+      "effect": 151,
+      "effectName": "SOLAR_BEAM",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 77,
+      "name": "Poisonpowder",
+      "effect": 66,
+      "effectName": "POISON",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 78,
+      "name": "Stun Spore",
+      "effect": 67,
+      "effectName": "PARALYZE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 79,
+      "name": "Sleep Powder",
+      "effect": 1,
+      "effectName": "SLEEP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 80,
+      "name": "Petal Dance",
+      "effect": 27,
+      "effectName": "RAMPAGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 81,
+      "name": "String Shot",
+      "effect": 20,
+      "effectName": "SPEED_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 82,
+      "name": "Dragon Rage",
+      "effect": 41,
+      "effectName": "DRAGON_RAGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 83,
+      "name": "Fire Spin",
+      "effect": 42,
+      "effectName": "TRAP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 84,
+      "name": "Thundershock",
+      "effect": 6,
+      "effectName": "PARALYZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 85,
+      "name": "Thunderbolt",
+      "effect": 6,
+      "effectName": "PARALYZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 86,
+      "name": "Thunder Wave",
+      "effect": 67,
+      "effectName": "PARALYZE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 87,
+      "name": "Thunder",
+      "effect": 152,
+      "effectName": "THUNDER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 88,
+      "name": "Rock Throw",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 89,
+      "name": "Earthquake",
+      "effect": 147,
+      "effectName": "EARTHQUAKE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 90,
+      "name": "Fissure",
+      "effect": 38,
+      "effectName": "OHKO",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 91,
+      "name": "Dig",
+      "effect": 155,
+      "effectName": "SEMI_INVULNERABLE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 92,
+      "name": "Toxic",
+      "effect": 33,
+      "effectName": "TOXIC",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 93,
+      "name": "Confusion",
+      "effect": 76,
+      "effectName": "CONFUSE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 94,
+      "name": "Psychic",
+      "effect": 72,
+      "effectName": "SPECIAL_DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 95,
+      "name": "Hypnosis",
+      "effect": 1,
+      "effectName": "SLEEP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 96,
+      "name": "Meditate",
+      "effect": 10,
+      "effectName": "ATTACK_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 97,
+      "name": "Agility",
+      "effect": 52,
+      "effectName": "SPEED_UP_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 98,
+      "name": "Quick Attack",
+      "effect": 103,
+      "effectName": "QUICK_ATTACK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 99,
+      "name": "Rage",
+      "effect": 81,
+      "effectName": "RAGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 100,
+      "name": "Teleport",
+      "effect": 153,
+      "effectName": "TELEPORT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 101,
+      "name": "Night Shade",
+      "effect": 87,
+      "effectName": "LEVEL_DAMAGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 102,
+      "name": "Mimic",
+      "effect": 82,
+      "effectName": "MIMIC",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 103,
+      "name": "Screech",
+      "effect": 59,
+      "effectName": "DEFENSE_DOWN_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 104,
+      "name": "Double Team",
+      "effect": 16,
+      "effectName": "EVASION_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 105,
+      "name": "Recover",
+      "effect": 32,
+      "effectName": "RESTORE_HP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 106,
+      "name": "Harden",
+      "effect": 11,
+      "effectName": "DEFENSE_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 107,
+      "name": "Minimize",
+      "effect": 108,
+      "effectName": "MINIMIZE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 108,
+      "name": "Smokescreen",
+      "effect": 23,
+      "effectName": "ACCURACY_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 109,
+      "name": "Confuse Ray",
+      "effect": 49,
+      "effectName": "CONFUSE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 110,
+      "name": "Withdraw",
+      "effect": 11,
+      "effectName": "DEFENSE_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 111,
+      "name": "Defense Curl",
+      "effect": 156,
+      "effectName": "DEFENSE_CURL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 112,
+      "name": "Barrier",
+      "effect": 51,
+      "effectName": "DEFENSE_UP_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 113,
+      "name": "Light Screen",
+      "effect": 35,
+      "effectName": "LIGHT_SCREEN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 114,
+      "name": "Haze",
+      "effect": 25,
+      "effectName": "HAZE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 115,
+      "name": "Reflect",
+      "effect": 65,
+      "effectName": "REFLECT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 116,
+      "name": "Focus Energy",
+      "effect": 47,
+      "effectName": "FOCUS_ENERGY",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 117,
+      "name": "Bide",
+      "effect": 26,
+      "effectName": "BIDE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 118,
+      "name": "Metronome",
+      "effect": 83,
+      "effectName": "METRONOME",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 119,
+      "name": "Mirror Move",
+      "effect": 9,
+      "effectName": "MIRROR_MOVE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 120,
+      "name": "Selfdestruct",
+      "effect": 7,
+      "effectName": "EXPLOSION",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 121,
+      "name": "Egg Bomb",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 122,
+      "name": "Lick",
+      "effect": 6,
+      "effectName": "PARALYZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 123,
+      "name": "Smog",
+      "effect": 2,
+      "effectName": "POISON_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 124,
+      "name": "Sludge",
+      "effect": 2,
+      "effectName": "POISON_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 125,
+      "name": "Bone Club",
+      "effect": 31,
+      "effectName": "FLINCH_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 126,
+      "name": "Fire Blast",
+      "effect": 4,
+      "effectName": "BURN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 127,
+      "name": "Waterfall",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 128,
+      "name": "Clamp",
+      "effect": 42,
+      "effectName": "TRAP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 129,
+      "name": "Swift",
+      "effect": 17,
+      "effectName": "ALWAYS_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 130,
+      "name": "Skull Bash",
+      "effect": 145,
+      "effectName": "SKULL_BASH",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 131,
+      "name": "Spike Cannon",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 132,
+      "name": "Constrict",
+      "effect": 70,
+      "effectName": "SPEED_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 133,
+      "name": "Amnesia",
+      "effect": 54,
+      "effectName": "SPECIAL_DEFENSE_UP_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 134,
+      "name": "Kinesis",
+      "effect": 23,
+      "effectName": "ACCURACY_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 135,
+      "name": "Softboiled",
+      "effect": 157,
+      "effectName": "SOFTBOILED",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 136,
+      "name": "Hi Jump Kick",
+      "effect": 45,
+      "effectName": "RECOIL_IF_MISS",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 137,
+      "name": "Glare",
+      "effect": 67,
+      "effectName": "PARALYZE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 138,
+      "name": "Dream Eater",
+      "effect": 8,
+      "effectName": "DREAM_EATER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 139,
+      "name": "Poison Gas",
+      "effect": 66,
+      "effectName": "POISON",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 140,
+      "name": "Barrage",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 141,
+      "name": "Leech Life",
+      "effect": 3,
+      "effectName": "ABSORB",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 142,
+      "name": "Lovely Kiss",
+      "effect": 1,
+      "effectName": "SLEEP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 143,
+      "name": "Sky Attack",
+      "effect": 75,
+      "effectName": "SKY_ATTACK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 144,
+      "name": "Transform",
+      "effect": 57,
+      "effectName": "TRANSFORM",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 145,
+      "name": "Bubble",
+      "effect": 70,
+      "effectName": "SPEED_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 146,
+      "name": "Dizzy Punch",
+      "effect": 76,
+      "effectName": "CONFUSE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 147,
+      "name": "Spore",
+      "effect": 1,
+      "effectName": "SLEEP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 148,
+      "name": "Flash",
+      "effect": 23,
+      "effectName": "ACCURACY_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 149,
+      "name": "Psywave",
+      "effect": 88,
+      "effectName": "PSYWAVE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 150,
+      "name": "Splash",
+      "effect": 85,
+      "effectName": "SPLASH",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 151,
+      "name": "Acid Armor",
+      "effect": 51,
+      "effectName": "DEFENSE_UP_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 152,
+      "name": "Crabhammer",
+      "effect": 43,
+      "effectName": "HIGH_CRITICAL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 153,
+      "name": "Explosion",
+      "effect": 7,
+      "effectName": "EXPLOSION",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 154,
+      "name": "Fury Swipes",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 155,
+      "name": "Bonemerang",
+      "effect": 44,
+      "effectName": "DOUBLE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 156,
+      "name": "Rest",
+      "effect": 37,
+      "effectName": "REST",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 157,
+      "name": "Rock Slide",
+      "effect": 31,
+      "effectName": "FLINCH_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 158,
+      "name": "Hyper Fang",
+      "effect": 31,
+      "effectName": "FLINCH_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 159,
+      "name": "Sharpen",
+      "effect": 10,
+      "effectName": "ATTACK_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 160,
+      "name": "Conversion",
+      "effect": 30,
+      "effectName": "CONVERSION",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 161,
+      "name": "Tri Attack",
+      "effect": 36,
+      "effectName": "TRI_ATTACK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 162,
+      "name": "Super Fang",
+      "effect": 40,
+      "effectName": "SUPER_FANG",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 163,
+      "name": "Slash",
+      "effect": 43,
+      "effectName": "HIGH_CRITICAL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 164,
+      "name": "Substitute",
+      "effect": 79,
+      "effectName": "SUBSTITUTE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 165,
+      "name": "Struggle",
+      "effect": 48,
+      "effectName": "RECOIL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 166,
+      "name": "Sketch",
+      "effect": 95,
+      "effectName": "SKETCH",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 167,
+      "name": "Triple Kick",
+      "effect": 104,
+      "effectName": "TRIPLE_KICK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 168,
+      "name": "Thief",
+      "effect": 105,
+      "effectName": "THIEF",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 169,
+      "name": "Spider Web",
+      "effect": 106,
+      "effectName": "MEAN_LOOK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 170,
+      "name": "Mind Reader",
+      "effect": 94,
+      "effectName": "LOCK_ON",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 171,
+      "name": "Nightmare",
+      "effect": 107,
+      "effectName": "NIGHTMARE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 172,
+      "name": "Flame Wheel",
+      "effect": 125,
+      "effectName": "THAW_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 173,
+      "name": "Snore",
+      "effect": 92,
+      "effectName": "SNORE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 174,
+      "name": "Curse",
+      "effect": 109,
+      "effectName": "CURSE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 175,
+      "name": "Flail",
+      "effect": 99,
+      "effectName": "FLAIL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 176,
+      "name": "Conversion 2",
+      "effect": 93,
+      "effectName": "CONVERSION_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 177,
+      "name": "Aeroblast",
+      "effect": 43,
+      "effectName": "HIGH_CRITICAL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 178,
+      "name": "Cotton Spore",
+      "effect": 60,
+      "effectName": "SPEED_DOWN_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 179,
+      "name": "Reversal",
+      "effect": 99,
+      "effectName": "FLAIL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 180,
+      "name": "Spite",
+      "effect": 100,
+      "effectName": "SPITE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 181,
+      "name": "Powder Snow",
+      "effect": 5,
+      "effectName": "FREEZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 182,
+      "name": "Protect",
+      "effect": 111,
+      "effectName": "PROTECT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 183,
+      "name": "Mach Punch",
+      "effect": 103,
+      "effectName": "QUICK_ATTACK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 184,
+      "name": "Scary Face",
+      "effect": 60,
+      "effectName": "SPEED_DOWN_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 185,
+      "name": "Faint Attack",
+      "effect": 17,
+      "effectName": "ALWAYS_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 186,
+      "name": "Sweet Kiss",
+      "effect": 49,
+      "effectName": "CONFUSE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 187,
+      "name": "Belly Drum",
+      "effect": 142,
+      "effectName": "BELLY_DRUM",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 188,
+      "name": "Sludge Bomb",
+      "effect": 2,
+      "effectName": "POISON_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 189,
+      "name": "Mud-Slap",
+      "effect": 73,
+      "effectName": "ACCURACY_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 190,
+      "name": "Octazooka",
+      "effect": 73,
+      "effectName": "ACCURACY_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 191,
+      "name": "Spikes",
+      "effect": 112,
+      "effectName": "SPIKES",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 192,
+      "name": "Zap Cannon",
+      "effect": 6,
+      "effectName": "PARALYZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 193,
+      "name": "Foresight",
+      "effect": 113,
+      "effectName": "FORESIGHT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 194,
+      "name": "Destiny Bond",
+      "effect": 98,
+      "effectName": "DESTINY_BOND",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 195,
+      "name": "Perish Song",
+      "effect": 114,
+      "effectName": "PERISH_SONG",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 196,
+      "name": "Icy Wind",
+      "effect": 70,
+      "effectName": "SPEED_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 197,
+      "name": "Detect",
+      "effect": 111,
+      "effectName": "PROTECT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 198,
+      "name": "Bone Rush",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 199,
+      "name": "Lock-On",
+      "effect": 94,
+      "effectName": "LOCK_ON",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 200,
+      "name": "Outrage",
+      "effect": 27,
+      "effectName": "RAMPAGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 201,
+      "name": "Sandstorm",
+      "effect": 115,
+      "effectName": "SANDSTORM",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 202,
+      "name": "Giga Drain",
+      "effect": 3,
+      "effectName": "ABSORB",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 203,
+      "name": "Endure",
+      "effect": 116,
+      "effectName": "ENDURE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 204,
+      "name": "Charm",
+      "effect": 58,
+      "effectName": "ATTACK_DOWN_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 205,
+      "name": "Rollout",
+      "effect": 117,
+      "effectName": "ROLLOUT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 206,
+      "name": "False Swipe",
+      "effect": 101,
+      "effectName": "FALSE_SWIPE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 207,
+      "name": "Swagger",
+      "effect": 118,
+      "effectName": "SWAGGER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 208,
+      "name": "Milk Drink",
+      "effect": 157,
+      "effectName": "SOFTBOILED",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 209,
+      "name": "Spark",
+      "effect": 6,
+      "effectName": "PARALYZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 210,
+      "name": "Fury Cutter",
+      "effect": 119,
+      "effectName": "FURY_CUTTER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 211,
+      "name": "Steel Wing",
+      "effect": 138,
+      "effectName": "DEFENSE_UP_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 212,
+      "name": "Mean Look",
+      "effect": 106,
+      "effectName": "MEAN_LOOK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 213,
+      "name": "Attract",
+      "effect": 120,
+      "effectName": "ATTRACT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 214,
+      "name": "Sleep Talk",
+      "effect": 97,
+      "effectName": "SLEEP_TALK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 215,
+      "name": "Heal Bell",
+      "effect": 102,
+      "effectName": "HEAL_BELL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 216,
+      "name": "Return",
+      "effect": 121,
+      "effectName": "RETURN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 217,
+      "name": "Present",
+      "effect": 122,
+      "effectName": "PRESENT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 218,
+      "name": "Frustration",
+      "effect": 123,
+      "effectName": "FRUSTRATION",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 219,
+      "name": "Safeguard",
+      "effect": 124,
+      "effectName": "SAFEGUARD",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 220,
+      "name": "Pain Split",
+      "effect": 91,
+      "effectName": "PAIN_SPLIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 221,
+      "name": "Sacred Fire",
+      "effect": 125,
+      "effectName": "THAW_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 222,
+      "name": "Magnitude",
+      "effect": 126,
+      "effectName": "MAGNITUDE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 223,
+      "name": "Dynamicpunch",
+      "effect": 76,
+      "effectName": "CONFUSE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 224,
+      "name": "Megahorn",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 225,
+      "name": "Dragonbreath",
+      "effect": 6,
+      "effectName": "PARALYZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 226,
+      "name": "Baton Pass",
+      "effect": 127,
+      "effectName": "BATON_PASS",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 227,
+      "name": "Encore",
+      "effect": 90,
+      "effectName": "ENCORE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 228,
+      "name": "Pursuit",
+      "effect": 128,
+      "effectName": "PURSUIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 229,
+      "name": "Rapid Spin",
+      "effect": 129,
+      "effectName": "RAPID_SPIN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 230,
+      "name": "Sweet Scent",
+      "effect": 24,
+      "effectName": "EVASION_DOWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 231,
+      "name": "Iron Tail",
+      "effect": 69,
+      "effectName": "DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 232,
+      "name": "Metal Claw",
+      "effect": 139,
+      "effectName": "ATTACK_UP_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 233,
+      "name": "Vital Throw",
+      "effect": 78,
+      "effectName": "VITAL_THROW",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 234,
+      "name": "Morning Sun",
+      "effect": 132,
+      "effectName": "MORNING_SUN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 235,
+      "name": "Synthesis",
+      "effect": 133,
+      "effectName": "SYNTHESIS",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 236,
+      "name": "Moonlight",
+      "effect": 134,
+      "effectName": "MOONLIGHT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 237,
+      "name": "Hidden Power",
+      "effect": 135,
+      "effectName": "HIDDEN_POWER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 238,
+      "name": "Cross Chop",
+      "effect": 43,
+      "effectName": "HIGH_CRITICAL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 239,
+      "name": "Twister",
+      "effect": 146,
+      "effectName": "TWISTER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 240,
+      "name": "Rain Dance",
+      "effect": 136,
+      "effectName": "RAIN_DANCE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 241,
+      "name": "Sunny Day",
+      "effect": 137,
+      "effectName": "SUNNY_DAY",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 242,
+      "name": "Crunch",
+      "effect": 72,
+      "effectName": "SPECIAL_DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 243,
+      "name": "Mirror Coat",
+      "effect": 144,
+      "effectName": "MIRROR_COAT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 244,
+      "name": "Psych Up",
+      "effect": 143,
+      "effectName": "PSYCH_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 245,
+      "name": "Extremespeed",
+      "effect": 103,
+      "effectName": "QUICK_ATTACK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 246,
+      "name": "Ancientpower",
+      "effect": 140,
+      "effectName": "ALL_STATS_UP_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 247,
+      "name": "Shadow Ball",
+      "effect": 72,
+      "effectName": "SPECIAL_DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 248,
+      "name": "Future Sight",
+      "effect": 148,
+      "effectName": "FUTURE_SIGHT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 249,
+      "name": "Rock Smash",
+      "effect": 69,
+      "effectName": "DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 250,
+      "name": "Whirlpool",
+      "effect": 42,
+      "effectName": "TRAP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 251,
+      "name": "Beat Up",
+      "effect": 154,
+      "effectName": "BEAT_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 252,
+      "name": "Fake Out",
+      "effect": 158,
+      "effectName": "FAKE_OUT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 253,
+      "name": "Uproar",
+      "effect": 159,
+      "effectName": "UPROAR",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 254,
+      "name": "Stockpile",
+      "effect": 160,
+      "effectName": "STOCKPILE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 255,
+      "name": "Spit Up",
+      "effect": 161,
+      "effectName": "SPIT_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 256,
+      "name": "Swallow",
+      "effect": 162,
+      "effectName": "SWALLOW",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 257,
+      "name": "Heat Wave",
+      "effect": 4,
+      "effectName": "BURN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 258,
+      "name": "Hail",
+      "effect": 164,
+      "effectName": "HAIL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 259,
+      "name": "Torment",
+      "effect": 165,
+      "effectName": "TORMENT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 260,
+      "name": "Flatter",
+      "effect": 166,
+      "effectName": "FLATTER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 261,
+      "name": "Will-O-Wisp",
+      "effect": 167,
+      "effectName": "WILL_O_WISP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 262,
+      "name": "Memento",
+      "effect": 168,
+      "effectName": "MEMENTO",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 263,
+      "name": "Facade",
+      "effect": 169,
+      "effectName": "FACADE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 264,
+      "name": "Focus Punch",
+      "effect": 170,
+      "effectName": "FOCUS_PUNCH",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 265,
+      "name": "Smellingsalt",
+      "effect": 171,
+      "effectName": "SMELLINGSALT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 266,
+      "name": "Follow Me",
+      "effect": 172,
+      "effectName": "FOLLOW_ME",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 267,
+      "name": "Nature Power",
+      "effect": 173,
+      "effectName": "NATURE_POWER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 268,
+      "name": "Charge",
+      "effect": 174,
+      "effectName": "CHARGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 269,
+      "name": "Taunt",
+      "effect": 175,
+      "effectName": "TAUNT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 270,
+      "name": "Helping Hand",
+      "effect": 176,
+      "effectName": "HELPING_HAND",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 271,
+      "name": "Trick",
+      "effect": 177,
+      "effectName": "TRICK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 272,
+      "name": "Role Play",
+      "effect": 178,
+      "effectName": "ROLE_PLAY",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 273,
+      "name": "Wish",
+      "effect": 179,
+      "effectName": "WISH",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 274,
+      "name": "Assist",
+      "effect": 180,
+      "effectName": "ASSIST",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 275,
+      "name": "Ingrain",
+      "effect": 181,
+      "effectName": "INGRAIN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 276,
+      "name": "Superpower",
+      "effect": 182,
+      "effectName": "SUPERPOWER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 277,
+      "name": "Magic Coat",
+      "effect": 183,
+      "effectName": "MAGIC_COAT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 278,
+      "name": "Recycle",
+      "effect": 184,
+      "effectName": "RECYCLE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 279,
+      "name": "Revenge",
+      "effect": 185,
+      "effectName": "REVENGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 280,
+      "name": "Brick Break",
+      "effect": 186,
+      "effectName": "BRICK_BREAK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 281,
+      "name": "Yawn",
+      "effect": 187,
+      "effectName": "YAWN",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 282,
+      "name": "Knock Off",
+      "effect": 188,
+      "effectName": "KNOCK_OFF",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 283,
+      "name": "Endeavor",
+      "effect": 189,
+      "effectName": "ENDEAVOR",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 284,
+      "name": "Eruption",
+      "effect": 190,
+      "effectName": "ERUPTION",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 285,
+      "name": "Skill Swap",
+      "effect": 191,
+      "effectName": "SKILL_SWAP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 286,
+      "name": "Imprison",
+      "effect": 192,
+      "effectName": "IMPRISON",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 287,
+      "name": "Refresh",
+      "effect": 193,
+      "effectName": "REFRESH",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 288,
+      "name": "Grudge",
+      "effect": 194,
+      "effectName": "GRUDGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 289,
+      "name": "Snatch",
+      "effect": 195,
+      "effectName": "SNATCH",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 290,
+      "name": "Secret Power",
+      "effect": 197,
+      "effectName": "SECRET_POWER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 291,
+      "name": "Dive",
+      "effect": 155,
+      "effectName": "SEMI_INVULNERABLE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 292,
+      "name": "Arm Thrust",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 293,
+      "name": "Camouflage",
+      "effect": 213,
+      "effectName": "CAMOUFLAGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 294,
+      "name": "Tail Glow",
+      "effect": 53,
+      "effectName": "SPECIAL_ATTACK_UP_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 295,
+      "name": "Luster Purge",
+      "effect": 72,
+      "effectName": "SPECIAL_DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 296,
+      "name": "Mist Ball",
+      "effect": 71,
+      "effectName": "SPECIAL_ATTACK_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 297,
+      "name": "Featherdance",
+      "effect": 58,
+      "effectName": "ATTACK_DOWN_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 298,
+      "name": "Teeter Dance",
+      "effect": 199,
+      "effectName": "TEETER_DANCE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 299,
+      "name": "Blaze Kick",
+      "effect": 200,
+      "effectName": "BLAZE_KICK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 300,
+      "name": "Mud Sport",
+      "effect": 201,
+      "effectName": "MUD_SPORT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 301,
+      "name": "Ice Ball",
+      "effect": 117,
+      "effectName": "ROLLOUT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 302,
+      "name": "Needle Arm",
+      "effect": 150,
+      "effectName": "FLINCH_MINIMIZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 303,
+      "name": "Slack Off",
+      "effect": 32,
+      "effectName": "RESTORE_HP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 304,
+      "name": "Hyper Voice",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 305,
+      "name": "Poison Fang",
+      "effect": 202,
+      "effectName": "POISON_FANG",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 306,
+      "name": "Crush Claw",
+      "effect": 69,
+      "effectName": "DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 307,
+      "name": "Blast Burn",
+      "effect": 80,
+      "effectName": "RECHARGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 308,
+      "name": "Hydro Cannon",
+      "effect": 80,
+      "effectName": "RECHARGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 309,
+      "name": "Meteor Mash",
+      "effect": 139,
+      "effectName": "ATTACK_UP_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 310,
+      "name": "Astonish",
+      "effect": 150,
+      "effectName": "FLINCH_MINIMIZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 311,
+      "name": "Weather Ball",
+      "effect": 203,
+      "effectName": "WEATHER_BALL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 312,
+      "name": "Aromatherapy",
+      "effect": 102,
+      "effectName": "HEAL_BELL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 313,
+      "name": "Fake Tears",
+      "effect": 62,
+      "effectName": "SPECIAL_DEFENSE_DOWN_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 314,
+      "name": "Air Cutter",
+      "effect": 43,
+      "effectName": "HIGH_CRITICAL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 315,
+      "name": "Overheat",
+      "effect": 204,
+      "effectName": "OVERHEAT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 316,
+      "name": "Odor Sleuth",
+      "effect": 113,
+      "effectName": "FORESIGHT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 317,
+      "name": "Rock Tomb",
+      "effect": 70,
+      "effectName": "SPEED_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 318,
+      "name": "Silver Wind",
+      "effect": 140,
+      "effectName": "ALL_STATS_UP_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 319,
+      "name": "Metal Sound",
+      "effect": 62,
+      "effectName": "SPECIAL_DEFENSE_DOWN_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 320,
+      "name": "Grasswhistle",
+      "effect": 1,
+      "effectName": "SLEEP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 321,
+      "name": "Tickle",
+      "effect": 205,
+      "effectName": "TICKLE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 322,
+      "name": "Cosmic Power",
+      "effect": 206,
+      "effectName": "COSMIC_POWER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 323,
+      "name": "Water Spout",
+      "effect": 190,
+      "effectName": "ERUPTION",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 324,
+      "name": "Signal Beam",
+      "effect": 76,
+      "effectName": "CONFUSE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 325,
+      "name": "Shadow Punch",
+      "effect": 17,
+      "effectName": "ALWAYS_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 326,
+      "name": "Extrasensory",
+      "effect": 150,
+      "effectName": "FLINCH_MINIMIZE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 327,
+      "name": "Sky Uppercut",
+      "effect": 207,
+      "effectName": "SKY_UPPERCUT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 328,
+      "name": "Sand Tomb",
+      "effect": 42,
+      "effectName": "TRAP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 329,
+      "name": "Sheer Cold",
+      "effect": 38,
+      "effectName": "OHKO",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 330,
+      "name": "Muddy Water",
+      "effect": 73,
+      "effectName": "ACCURACY_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 331,
+      "name": "Bullet Seed",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 332,
+      "name": "Aerial Ace",
+      "effect": 17,
+      "effectName": "ALWAYS_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 333,
+      "name": "Icicle Spear",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 334,
+      "name": "Iron Defense",
+      "effect": 51,
+      "effectName": "DEFENSE_UP_2",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 335,
+      "name": "Block",
+      "effect": 106,
+      "effectName": "MEAN_LOOK",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 336,
+      "name": "Howl",
+      "effect": 10,
+      "effectName": "ATTACK_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 337,
+      "name": "Dragon Claw",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 338,
+      "name": "Frenzy Plant",
+      "effect": 80,
+      "effectName": "RECHARGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 339,
+      "name": "Bulk Up",
+      "effect": 208,
+      "effectName": "BULK_UP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 340,
+      "name": "Bounce",
+      "effect": 155,
+      "effectName": "SEMI_INVULNERABLE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 341,
+      "name": "Mud Shot",
+      "effect": 70,
+      "effectName": "SPEED_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 342,
+      "name": "Poison Tail",
+      "effect": 209,
+      "effectName": "POISON_TAIL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 343,
+      "name": "Covet",
+      "effect": 105,
+      "effectName": "THIEF",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 344,
+      "name": "Volt Tackle",
+      "effect": 198,
+      "effectName": "DOUBLE_EDGE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 345,
+      "name": "Magical Leaf",
+      "effect": 17,
+      "effectName": "ALWAYS_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 346,
+      "name": "Water Sport",
+      "effect": 210,
+      "effectName": "WATER_SPORT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 347,
+      "name": "Calm Mind",
+      "effect": 211,
+      "effectName": "CALM_MIND",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 348,
+      "name": "Leaf Blade",
+      "effect": 43,
+      "effectName": "HIGH_CRITICAL",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 349,
+      "name": "Dragon Dance",
+      "effect": 212,
+      "effectName": "DRAGON_DANCE",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 350,
+      "name": "Rock Blast",
+      "effect": 29,
+      "effectName": "MULTI_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 351,
+      "name": "Shock Wave",
+      "effect": 17,
+      "effectName": "ALWAYS_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 352,
+      "name": "Water Pulse",
+      "effect": 76,
+      "effectName": "CONFUSE_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 353,
+      "name": "Doom Desire",
+      "effect": 148,
+      "effectName": "FUTURE_SIGHT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 354,
+      "name": "Psycho Boost",
+      "effect": 204,
+      "effectName": "OVERHEAT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 1207,
+      "name": "Close Combat",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 1234,
+      "name": "X-Scissor",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 1261,
+      "name": "Terastallize",
+      "effect": 135,
+      "effectName": "HIDDEN_POWER",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 1318,
+      "name": "Dazlinggleam",
+      "effect": 0,
+      "effectName": "HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 1319,
+      "name": "Moonblast",
+      "effect": 72,
+      "effectName": "SPECIAL_DEFENSE_DOWN_HIT",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 1321,
+      "name": "Roost",
+      "effect": 32,
+      "effectName": "RESTORE_HP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    },
+    {
+      "id": 1370,
+      "name": "Aqua Ring",
+      "effect": 32,
+      "effectName": "RESTORE_HP",
+      "nativeDispatcher": true,
+      "originalBaselineBehaviorFixture": true,
+      "exhaustiveInteractionParityProven": false
+    }
+  ],
+  "testReport": "native_battle_test_results.json",
+  "limitations": [
+    "Unreal compilation/UHT not run",
+    "Unreal adapter/RPC/native UI not exercised",
+    "Behavioral fixtures do not exhaust every move/status/item interaction",
+    "Editor import, cooked multiplayer and target-load tests required"
+  ],
+  "behavioralFixtureCases": 847,
+  "structuredAudioTimelineCompared": true
+}

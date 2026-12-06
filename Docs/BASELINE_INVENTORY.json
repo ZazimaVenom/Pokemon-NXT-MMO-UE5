@@ -1,0 +1,373 @@
+{
+  "baseline_version": "0.6.12-alpha",
+  "pack": "ed3bbfd4c3c26dff1a57e2de",
+  "baseline_root": "/workspace/scratch/2ad03b078151/baseline/Pokemon_NXT_MMO_v0.6.12-alpha_Source_RegionalSurf",
+  "architecture": {
+    "server": "Python asyncio/aiohttp WebSocket world + MySQL or explicit development SQLite",
+    "client": "JavaScript/Canvas/CSS in a local Edge app-window launcher",
+    "unreal_modules_found": 0,
+    "transport": "WebSocket nxt.v1; HTTP health/world route; no Unreal replication",
+    "server_authority": "Intents only; server owns position validation, battle, inventory, economy, ownership, progression and persistence"
+  },
+  "counts": {
+    "maps": 959,
+    "playable_maps": 951,
+    "kanto_maps": 425,
+    "johto_maps": 534,
+    "species_profiles": 877,
+    "moves": 361,
+    "items": 428,
+    "trainers": 1294,
+    "gyms": 16,
+    "tiles": 922845,
+    "nonzero_collision_tiles": 414972,
+    "objects": 6049,
+    "warps": 5086,
+    "connections": 362,
+    "python_test_modules": 53,
+    "node_test_modules": 9,
+    "png_assets": 15312,
+    "wav_assets": 1548,
+    "ogg_assets": 818,
+    "json_assets": 961,
+    "kanto_dialogue_bindings": 642,
+    "johto_dialogue_bindings": 2158
+  },
+  "source_defaults": {
+    "human_cap": 1000,
+    "bot_population": 2000,
+    "visible_bots_per_map": 8,
+    "tick_hz": 10,
+    "step_ms": 160,
+    "account_autosave_seconds": 5,
+    "bot_field_persist_seconds": 2,
+    "bot_collection_limit": 120
+  },
+  "user_requested_changes": {
+    "engine": "Unreal Engine 5.8",
+    "human_cap_default": 100,
+    "bot_population_range": [
+      0,
+      5000
+    ],
+    "account_persistence": "Server-only USaveGame .sav; no HTTP account creation",
+    "bot_persistence": "Bounded JSON current-state only; no historical archive",
+    "UI": "Native Unreal UI",
+    "setup": "Editor topbar auto-import/assets/levels/settings"
+  },
+  "features": [
+    {
+      "id": "accounts",
+      "description": "Registration/login with home, six starter choices, Red/Leaf appearance, case-insensitive name identity, hashed passwords, ban and rate controls",
+      "evidence": [
+        "Server/server.py",
+        "Server/nxt/security.py",
+        "Server/nxt/store.py"
+      ]
+    },
+    {
+      "id": "world",
+      "description": "Server tile movement, step sequences and cadence, map-local area-of-interest entity diffs, follower appearance/variety, chat, inter-map connections and warps",
+      "evidence": [
+        "Server/nxt/world.py",
+        "Client/app/renderer.js"
+      ]
+    },
+    {
+      "id": "collision",
+      "description": "Per-tile collision, behavior, elevation, directional transitions, water rules, environmental object blockers, per-owner Cut and story blockers",
+      "evidence": [
+        "Server/nxt/world.py",
+        "Server/nxt/field_moves.py",
+        "Server/nxt/story_events.py",
+        "Server/nxt/kanto_obstacles.py"
+      ]
+    },
+    {
+      "id": "portal_navigation",
+      "description": "Personal exterior-return stacks, dynamic Center upstairs/downstairs return, Goldenrod elevator floor return and interior repairs",
+      "evidence": [
+        "Server/nxt/portals.py",
+        "Server/data/interior_repairs.json"
+      ]
+    },
+    {
+      "id": "combat",
+      "description": "Authoritative Gen-III singles: legal moves, PP, accuracy, speed/order, damage, status, volatile conditions, stages, weather, screens, multi-hit, fixed/OHKO, recoil/drain, two-turn, copy/call, temporary moves, substitute/protect, delayed actions, held items",
+      "evidence": [
+        "Server/nxt/combat.py",
+        "Server/data/battle_mechanics.json"
+      ]
+    },
+    {
+      "id": "encounters",
+      "description": "Regional map, terrain, floor and day/time encounter pools; wild level/species/variety chosen only by server",
+      "evidence": [
+        "Server/nxt/encounters.py",
+        "Server/data/encounter_bindings.json"
+      ]
+    },
+    {
+      "id": "growth",
+      "description": "IVs, EVs, natures, experience curves, level growth, source learnsets, move teaching/replacement/remembering, queued/deferred/resumed evolution",
+      "evidence": [
+        "Server/nxt/content.py",
+        "Server/nxt/growth.py",
+        "Server/data/learnsets.json"
+      ]
+    },
+    {
+      "id": "varieties",
+      "description": "Normal, Ancient, Metallic, Shiny, Mystic, Shadow; cosmetics persist through capture, trade, PC and evolution; owner variety dex and follower effects",
+      "evidence": [
+        "Server/nxt/varieties.py",
+        "Server/data/varieties.json",
+        "Client/app/varieties.js"
+      ]
+    },
+    {
+      "id": "inventory",
+      "description": "Pocket/search/detail Bag UI, target/slot-aware medicine, PP/PP-Up, training, evolution, TMs, held items, give/take/swap, buy/sell, source namespaces and non-tradable keys",
+      "evidence": [
+        "Server/nxt/items.py",
+        "Client/app/app.js",
+        "Server/data/item_mechanics.json",
+        "Server/data/kanto_items.json"
+      ]
+    },
+    {
+      "id": "capture",
+      "description": "Multiple capture ball effects and current-turn modifiers, native-style four-shake catch resolver, capacity checks and saved capture identity",
+      "evidence": [
+        "Server/nxt/combat.py",
+        "Server/nxt/items.py"
+      ]
+    },
+    {
+      "id": "collection",
+      "description": "Party UUID ordering, owned-creature PC storage, release/ownership constraints, Pokemon summary, dex and variety collection state",
+      "evidence": [
+        "Server/nxt/world.py",
+        "Server/nxt/growth.py"
+      ]
+    },
+    {
+      "id": "trade",
+      "description": "Nearby invitations, offers and revision/digest confirmation, locked ownership, two-owner atomic SQL transaction and replay-protected audit ID",
+      "evidence": [
+        "Server/nxt/world.py",
+        "Server/nxt/store.py"
+      ]
+    },
+    {
+      "id": "duels",
+      "description": "Player invitation/acceptance, authoritative shared battle engine, timeout/disconnect behavior",
+      "evidence": [
+        "Server/nxt/world.py"
+      ]
+    },
+    {
+      "id": "trainers_and_gyms",
+      "description": "1294 authored trainer records and 16 Gym challenges, opponent team previews, rewards and saved badge progression",
+      "evidence": [
+        "Server/nxt/world.py",
+        "Server/data/adventure_rom.json"
+      ]
+    },
+    {
+      "id": "npc_services",
+      "description": "Static regional dialogue, Centers/Nurse Joy, source shops, NPC gifts and supported field services",
+      "evidence": [
+        "Server/nxt/dialogue.py",
+        "Server/nxt/kanto_gifts.py",
+        "Server/nxt/kanto_field.py"
+      ]
+    },
+    {
+      "id": "adventure",
+      "description": "11 authored goals with one-time claims, five unlocks, journal, regional travel licenses, per-owner field pickups",
+      "evidence": [
+        "Server/nxt/adventure.py",
+        "Server/data/adventure.json"
+      ]
+    },
+    {
+      "id": "cut",
+      "description": "Regional badge-gated personal Cut removal, stable per-character tree IDs, no globally removed obstacles",
+      "evidence": [
+        "Server/nxt/field_moves.py"
+      ]
+    },
+    {
+      "id": "sudowoodo",
+      "description": "Whitney-earned SquirtBottle, Route 36 personal obstacle, Lv20 battle/capture and success-only durable clear",
+      "evidence": [
+        "Server/nxt/story_events.py"
+      ]
+    },
+    {
+      "id": "surf",
+      "description": "Kanto Soul or Johto Fog badge plus Water-type party member, legal shoreline boarding, server-chosen partner, replicated surf state, land dismount, no HM requirement",
+      "evidence": [
+        "Server/nxt/surf.py"
+      ]
+    },
+    {
+      "id": "kanto_field",
+      "description": "167 visible and 183 hidden pickups; 50 TMs; gifts, fossils, doors, switches, Rocket lift, Itemfinder, bicycle, repel, escape, Safari adaptations",
+      "evidence": [
+        "Server/nxt/kanto_field.py",
+        "Server/nxt/kanto_gifts.py",
+        "Server/nxt/kanto_obstacles.py",
+        "Server/nxt/safari.py"
+      ]
+    },
+    {
+      "id": "johto_field",
+      "description": "361 source-backed pickups across 125 identities; explicit item effects/services and 9 extracted machine assignments",
+      "evidence": [
+        "Server/data/adventure_rom.json",
+        "Server/nxt/items.py"
+      ]
+    },
+    {
+      "id": "autonomous_bots",
+      "description": "Persistent bot identities, same owned party for follower/combat/growth, visible stable cohorts, genuine wild combat/capture/training/heal/restock, offscreen simulation, home-region level-safe travel, ranked Elo ladder and persistent human rivalry",
+      "evidence": [
+        "Server/nxt/ai_trainers.py",
+        "Server/nxt/ai_store.py"
+      ]
+    },
+    {
+      "id": "bot_stability",
+      "description": "Independent field and competitive clocks, bounded catch-up/work batches, in-memory authority, batched dirty persistence, dwell-time hysteresis/resident floors/staggered departures",
+      "evidence": [
+        "Server/nxt/ai_trainers.py"
+      ]
+    },
+    {
+      "id": "audio",
+      "description": "Native source music/SFX/cries, deterministic event deduplication, regional playlists and owner-confirmed cues",
+      "evidence": [
+        "Client/app/audio.js",
+        "Client/app/audio_controls.js",
+        "Server/nxt/world.py"
+      ]
+    },
+    {
+      "id": "admin",
+      "description": "Host-local terminal controls: 81 canonical commands and 21 aliases, short-lived confirmation tokens for destructive edits, atomic audit, developer commands default off",
+      "evidence": [
+        "Server/nxt/admin_console.py",
+        "Server/nxt/admin_store.py"
+      ]
+    },
+    {
+      "id": "persistence",
+      "description": "MySQL default or explicit development SQLite; one owner aggregate per account, revisions, transaction fencing and single-world lease, critical action commit-before-ack, frequent dirty movement save",
+      "evidence": [
+        "Server/nxt/store.py",
+        "Server/nxt/ai_store.py"
+      ]
+    },
+    {
+      "id": "presentation",
+      "description": "Canvas map rendering with ground/overlay, tile actors/followers, full HTML/CSS native-looking login/world/battle/bag/party/dex/journal/trade/AI panels",
+      "evidence": [
+        "Client/app/app.js",
+        "Client/app/renderer.js",
+        "Client/app/styles.css"
+      ]
+    }
+  ],
+  "varieties": {
+    "format": 1,
+    "order": [
+      "normal",
+      "ancient",
+      "metallic",
+      "shiny",
+      "mystic",
+      "shadow"
+    ],
+    "definitions": {
+      "normal": {
+        "label": "Normal",
+        "weight": 9000,
+        "color": "#BDCAD8"
+      },
+      "ancient": {
+        "label": "Ancient",
+        "weight": 250,
+        "color": "#FFAA55"
+      },
+      "metallic": {
+        "label": "Metallic",
+        "weight": 250,
+        "color": "#91DCEC"
+      },
+      "shiny": {
+        "label": "Shiny",
+        "weight": 125,
+        "color": "#FFF07A"
+      },
+      "mystic": {
+        "label": "Mystic",
+        "weight": 250,
+        "color": "#C49AFF"
+      },
+      "shadow": {
+        "label": "Shadow",
+        "weight": 125,
+        "color": "#F879B3"
+      }
+    },
+    "rollDenominator": 10000,
+    "assetManifestSha256": "b9bdff78b4310c5f4a95fe299d908783d4b845bb48f83b0f035bac341fa7edef",
+    "coverage": {
+      "species": 877,
+      "fullyCoveredSpecies": 677,
+      "kantoJohtoSpecies": 251,
+      "uploadedFronts": 3697,
+      "availableCounts": {
+        "normal": 877,
+        "ancient": 677,
+        "metallic": 755,
+        "shiny": 877,
+        "mystic": 755,
+        "shadow": 755
+      }
+    }
+  },
+  "baseline_explicit_limits": [
+    "951 of 959 map records flagged playable; no proof that all 959 should be freely exposed",
+    "Singles-only battles; doubles-only effects cleanly fail",
+    "491 Sigma identities lack reviewed exact Low Kick weight",
+    "No arbitrary ROM script/cutscene/native special execution",
+    "Gym puzzles pre-opened in MMO adaptation",
+    "No fishing, Headbutt, contest/swarm/roaming or all scripted legendary encounter implementation",
+    "Some ability edge cases unsupported; unknown Skill Capsule destination abilities rejected",
+    "Full later-generation behavior and cycle-perfect cartridge parity not claimed",
+    "Baseline regional bot travel uses teleport relocation, not cross-map pathfinding",
+    "Variety art complete for 251 Kanto/Johto species and 677 full-profile sets, not every variety for all 877 profiles"
+  ],
+  "portability_findings": [
+    "Existing source cannot compile as an Unreal plugin; native port or explicitly shipped embedded runtime adapter is required",
+    "Importing JSON catalogs alone does not port executable mechanics; combat and item rules live in Python",
+    "Source map art is directly reusable as textures; collision/behavior/elevation/objects/warps require gameplay conversion",
+    "Unreal accounts must replace SQL transaction and auth services with host-owned .sav implementations; .sav file extension alone does not establish network security",
+    "Trade requires a recoverable multi-account commit design when replacing SQL with per-account .sav files",
+    "Production-ready claim requires UE5.8 UnrealBuildTool/UHT compile, editor import, cook/package and multi-process network acceptance",
+    "100 players and 5000 bots are settings targets until load and soak tested, not validated capacity"
+  ],
+  "bounded_bot_save_requirements": [
+    "Persist current state and scalar cumulative counters only; exclude ai_activity, activity feed, battle logs, travel history and ever-growing rivalry arrays",
+    "Baseline bot state caps creature count at min(max_owned,120), but mon history/notes and arbitrary state fields still need explicit bounds",
+    "Prefer stable per-bot JSON or small fixed shards; atomic temp replacement with bounded backup count and maximum bytes per record/file",
+    "Debounce dirty writes on short configured interval, bounded work queue and one writer; ensure shutdown flush and crash-recovery policy",
+    "Clamp population 0..5000 and define retirement/reactivation without unbounded abandoned files",
+    "Do not accumulate five hours of events then serialize the archive; update bounded current snapshots continuously",
+    "Validate loaded schema, IDs, field lengths, collections and file-size limits before allocation; reject corrupt saves with clear diagnostics"
+  ],
+  "audit_type": "Read-only inspection; baseline source not modified; no UE compile/run validation performed"
+}

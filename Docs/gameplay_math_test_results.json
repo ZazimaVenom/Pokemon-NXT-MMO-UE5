@@ -1,0 +1,23 @@
+{
+  "test": "Native gameplay arithmetic compiled from shipped header",
+  "status": "passed",
+  "scope": "Pure C++ arithmetic only; not an Unreal compile, runtime, network, or gameplay-parity test.",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+  "undefined_behavior_sanitizer": true,
+  "reference_cases": {
+    "xp": 600,
+    "type": 361,
+    "stat": 24000,
+    "damage": 144
+  },
+  "boundary_cases": 11,
+  "total_cases": 25116,
+  "baseline_source_digests_checked": true,
+  "reference": {
+    "baseline_content_sha256": "36aa9d69ad3bfbb6b8b41d70277f130e725e81ceb3301e6d0b743525fa201c2b",
+    "baseline_combat_sha256": "88c48ad689547ac76270fa0e4e996bccaacb1263b8d097ee077fcf12ac01d191",
+    "fixture_sha256": "c95440ee3e8248fe928ed537827fdbd1c4d028ca40667f1966b3a0aaa05b1d2f"
+  },
+  "header_sha256": "d56db9317d879ede2bad2ac96c5dff4ca7ea2da9c3a0778b5a1cd4d2682698fa",
+  "failures": []
+}

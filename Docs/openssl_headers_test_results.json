@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "unwrapped_collision_reproduced": true,
+  "wrapped_compile_and_execution_cases": 2,
+  "caller_macro_state_preserved": true,
+  "sha256_known_answer_passed": true,
+  "scope": "Actual shipped OpenSSL include wrapper with system headers/library and a synthetic UI namespace under C++17/UBSan. No Unreal, UHT or bundled Windows OpenSSL execution.",
+  "sha256": {
+    "Source/PokemonNXTRuntime/Private/NXTOpenSSL.h": "2ff5f043794aeb529413c9e695805245635f06d131ee3f961f73a500f3ae8369",
+    "Tools/tests/test_openssl_headers.cpp": "4726eac5ed25c3c0905e6dedcb0c6f8273a8738142e0a0f3f9af44b967efd9c1",
+    "Tools/test_openssl_headers.py": "02bf95da584bf79b14ef157d6c8bba1a989279ae7b62fe0d1c705cd2cc219ffd"
+  }
+}

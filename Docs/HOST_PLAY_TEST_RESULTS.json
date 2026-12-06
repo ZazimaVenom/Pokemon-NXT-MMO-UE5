@@ -1,0 +1,52 @@
+{
+  "version": "0.4.2-host-and-play",
+  "date": "2026-11-11",
+  "tests": [
+    {
+      "test": "test_account_write.py",
+      "exit_code": 0,
+      "seconds": 0.96,
+      "output": "17 shared account-write fault cases and 5 save-existence classification cases passed\n"
+    },
+    {
+      "test": "test_auth_protocol.py",
+      "exit_code": 0,
+      "seconds": 0.78,
+      "output": "test_account_binding (__main__.AuthProtocolTests.test_account_binding) ... ok\ntest_nonce_binding (__main__.AuthProtocolTests.test_nonce_binding) ... ok\ntest_pbkdf_vector (__main__.AuthProtocolTests.test_pbkdf_vector) ... ok\ntest_proof_vector (__main__.AuthProtocolTests.test_proof_vector) ... ok\ntest_rsa_oaep_registration_and_tamper (__main__.AuthProtocolTests.test_rsa_oaep_registration_and_tamper) ... ok\ntest_wrong_password (__main__.AuthProtocolTests.test_wrong_password) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.622s\n\nOK\n"
+    },
+    {
+      "test": "test_auth_gate.py",
+      "exit_code": 0,
+      "seconds": 1.65,
+      "output": "1138 native content-identity/auth-rate policy checks passed\n"
+    },
+    {
+      "test": "test_host_controls.py",
+      "exit_code": 0,
+      "seconds": 1.12,
+      "output": "4432 shared host-control and admin-journal fault checks passed\n"
+    },
+    {
+      "test": "test_admin_rules.py",
+      "exit_code": 0,
+      "seconds": 1.09,
+      "output": "1275 native admin parser/registry/bounds checks passed\n"
+    },
+    {
+      "test": "test_trade_journal.py",
+      "exit_code": 0,
+      "seconds": 0.77,
+      "output": "14 native journal-order fault cases and 11 shared journal-intent fault cases passed\n"
+    },
+    {
+      "test": "test_assets.py",
+      "exit_code": 0,
+      "seconds": 3.14,
+      "output": "test_all_asset_bytes_match_manifest (__main__.ContentChecks.test_all_asset_bytes_match_manifest) ... ok\ntest_all_maps_and_art_are_present (__main__.ContentChecks.test_all_maps_and_art_are_present) ... ok\ntest_audio_catalog_paths_and_bindings (__main__.ContentChecks.test_audio_catalog_paths_and_bindings) ... ok\ntest_collision_rectangles_preserve_each_authored_tile (__main__.ContentChecks.test_collision_rectangles_preserve_each_authored_tile) ... ok\ntest_layout_never_overlaps (__main__.ContentChecks.test_layout_never_overlaps) ... ok\ntest_published_mechanics_and_varieties_retained (__main__.ContentChecks.test_published_mechanics_and_varieties_retained) ... ok\ntest_runtime_data_is_identical_to_source_data (__main__.ContentChecks.test_runtime_data_is_identical_to_source_data) ... ok\ntest_unreal_paths_are_unique_and_deterministic (__main__.ContentChecks.test_unreal_paths_are_unique_and_deterministic) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 2.878s\n\nOK\n"
+    }
+  ],
+  "unreal_build_executed": false,
+  "unreal_runtime_executed": false,
+  "windows_rebuild_helper_executed": false,
+  "capacity_load_test_executed": false
+}

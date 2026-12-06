@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "scope": "Offline Python recovery and validator filesystem tests; no Unreal execution or Windows execution.",
+  "command": "python3 -m unittest -v test_rival_index_recovery test_rival_save_validator",
+  "tests_run": 26,
+  "recovery_tests": 19,
+  "validator_tests": 7,
+  "elapsed_seconds": 5.55,
+  "platform": "Linux",
+  "python": "3.12.14",
+  "sha256": {
+    "Tools/recover_rival_index.py": "0d338f0cd211c0a4d7c7c7185707c8cb14604bc73b90de1f7c7de8064347b0a2",
+    "Tools/test_rival_index_recovery.py": "03abf7bd1f5d99bc408fc9b2ebb9a6f731216d5251705b6fa050326cd5c99481",
+    "Tools/validate_rival_save.py": "32c9a3cfb243d12481848f87a87a14bb49e8e84ad3e26e04150c450fd5d700d9",
+    "Tools/test_rival_save_validator.py": "25572778cef85ead86acc2cb5939bab14d71e1304426d02be05009057ec85779"
+  },
+  "bundled_catalog_inspection": {
+    "bytes": 13090602,
+    "sha256": "ad595f353a8b009ab1e3c2bbb78b9d2d4ee07850906484e81f33a6b66fe9b984",
+    "validated_records": 1,
+    "index_written": false
+  },
+  "limitations": [
+    "The last committed count cannot be inferred when the index is absent.",
+    "Recovery requires a reviewed explicit count, validates the entire present shard set and restores only index metadata.",
+    "No cross-shard or account/rival transaction is claimed.",
+    "Windows host lease and MoveFileEx publication require Windows execution."
+  ]
+}

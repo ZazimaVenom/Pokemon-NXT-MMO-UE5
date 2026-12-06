@@ -1,0 +1,24 @@
+{
+  "test": "Native item arithmetic compiled from shipped header",
+  "status": "passed",
+  "scope": "Arithmetic only; Unreal adapter, UHT, network, UI and packaged runtime are not tested by this script.",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+  "undefined_behavior_sanitizer": true,
+  "case_counts": {
+    "pp": 2166,
+    "friendship": 360,
+    "vitamin": 42,
+    "effort": 756,
+    "migrate": 840,
+    "hp": 140
+  },
+  "total_cases": 4304,
+  "reference_sha256": "4ee36ce66f887ba56eae1b320ae4cea4b305b95efb295a1a436536daf391b9da",
+  "header_sha256": "b8f089c32470199e598027a67bd76779f006270525c6af6eff6b78cab1232ef1",
+  "baseline_source_sha256": {
+    "content.py": "36aa9d69ad3bfbb6b8b41d70277f130e725e81ceb3301e6d0b743525fa201c2b",
+    "items.py": "bed52c467a36d8de936aa7eada719485ba4694a1a2d3388f5684de1da847d978",
+    "growth.py": "ae84865cd12038357a520fe24d528dc700c118aa954eff3cbd72ebec1574812a"
+  },
+  "failures": []
+}

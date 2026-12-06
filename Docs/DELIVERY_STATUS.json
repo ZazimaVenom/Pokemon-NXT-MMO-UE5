@@ -1,0 +1,304 @@
+{
+  "delivery": "0.4.1-native-source",
+  "source_baseline": "0.6.12-alpha Regional Surf",
+  "unreal_target": "5.8",
+  "unreal_available": false,
+  "unreal_compile": "NOT RUN",
+  "editor_import_and_cook": "NOT RUN",
+  "multiplayer_and_soak": "NOT RUN",
+  "ready_to_play_verified": false,
+  "full_gameplay_parity_verified": false,
+  "implementation_scope": "Native source port with runtime/editor modules and complete supplied source assets. All ten remaining items in the standalone-feature audit are implemented in 0.4.0; end-to-end Unreal integration and complete playthrough parity remain unverified.",
+  "executed": {
+    "assets": {
+      "passed": true,
+      "tests": 8,
+      "scope": "Source assets and catalog consistency; no Unreal import"
+    },
+    "field_content": {
+      "passed": true,
+      "tests": 12,
+      "scope": "Authored data, bounded field-view calculation and static field contracts; no Unreal field playthrough"
+    },
+    "auth_protocol_reference": {
+      "passed": true,
+      "tests": 6,
+      "scope": "Independent Python/OpenSSL protocol reference; no native encrypted socket execution"
+    },
+    "trade_journal_policy": {
+      "passed": true,
+      "cases": 25,
+      "scope": "14 shared C++ journal ordering cases plus 11 shared intent write-outcome faults; no Unreal disk I/O"
+    },
+    "rival_save_validator": {
+      "passed": true,
+      "tests": 7,
+      "scope": "Read-only Python schema inspector and synthetic data; no native writer stress test"
+    },
+    "native_arithmetic": {
+      "passed": true,
+      "cases": 25116,
+      "scope": "Actual pure C++ arithmetic compiled with GCC/UBSan"
+    },
+    "native_item_math": {
+      "passed": true,
+      "cases": 4304,
+      "scope": "Actual item/growth C++ arithmetic compiled with GCC/UBSan"
+    },
+    "native_battles": {
+      "passed": true,
+      "cases": 847,
+      "scope": "Actual C++ battle core compared with original Python gameplay state and ordered audio events, with UBSan"
+    },
+    "native_rival_rules": {
+      "passed": true,
+      "cases": 15528,
+      "scope": "Actual C++ scheduler, ranking, budget and JSON framing rules under UBSan; no UE tick or writer"
+    },
+    "native_audio_timeline": {
+      "passed": true,
+      "cases": 1444,
+      "scheduled_sounds": 5984,
+      "scope": "Actual C++ scheduling arithmetic compared with original JavaScript under UBSan; no audio playback/DSP"
+    },
+    "native_world_rules": {
+      "passed": true,
+      "cases": 59832,
+      "scope": "Actual portable C++ tile admission rules compared with original server results under UBSan; no UE movement/render/replication execution"
+    },
+    "native_ui_rules": {
+      "passed": true,
+      "cases": 376,
+      "scope": "Actual portable C++ target retention, rendered-view freshness and viewport rules under UBSan; no UMG rendering/input execution",
+      "report": "Docs/ui_rules_test_results.json"
+    },
+    "account_write_policy": {
+      "passed": true,
+      "cases": 22,
+      "scope": "17 shared C++ write-outcome fault cases plus 5 exact save-existence classifications; no native filesystem/SaveGame execution"
+    },
+    "rival_index_recovery": {
+      "passed": true,
+      "tests": 19,
+      "scope": "Offline Python CLI/filesystem tests on Linux, including bounded validation, leases, no-clobber publication and stale plans; Windows and Unreal not executed"
+    },
+    "native_admin_rules": {
+      "passed": true,
+      "scope": "Production portable admin parser, registry and numeric bounds with GCC/UBSan. Unreal commands and native saves NOT RUN.",
+      "report": "Docs/admin_rules_test_results.json",
+      "checks": 1275
+    },
+    "native_host_controls": {
+      "passed": true,
+      "scope": "Actual shared C++ moderation, generation/revision guards, batch two-slot replay and intent-outcome policies under GCC/UBSan; no Unreal or native disk-fault execution.",
+      "report": "Docs/host_controls_test_results.json",
+      "checks": 4432
+    },
+    "native_auth_gate": {
+      "passed": true,
+      "scope": "Actual portable C++ host-console authority policy, content identity validation and bounded per-peer/global token-bucket rules under UBSan; no Unreal network, content stream hash or UHT execution.",
+      "report": "Docs/auth_gate_test_results.json",
+      "checks": 1138
+    },
+    "native_ranking_rules": {
+      "passed": true,
+      "scope": "Actual portable C++ ranking, counters, page and cache-observation policy under UBSan; no Unreal execution.",
+      "report": "Docs/ranking_rules_test_results.json",
+      "cases": 23419
+    },
+    "native_ui_filters": {
+      "passed": true,
+      "scope": "Actual portable C++ UI rules; source-derived pocket fixtures; no UMG/Unreal execution",
+      "report": "Docs/ui_filter_test_results.json",
+      "baseline_pocket_cases": 465,
+      "sort_modes": 3,
+      "discovery_cases": 80
+    },
+    "native_local_audio": {
+      "passed": true,
+      "scope": "Actual portable local mixer gain rules; no Unreal audio playback or client preference filesystem execution",
+      "report": "Docs/local_audio_test_results.json",
+      "cases": 514
+    },
+    "native_battle_visuals": {
+      "passed": true,
+      "scope": "Actual portable battle presentation transforms/bounds with source keyframe expectations; no UMG rendering or native network widget lifecycle",
+      "report": "Docs/battle_visual_test_results.json",
+      "checks": 61241
+    },
+    "native_dialogue": {
+      "passed": true,
+      "scope": "Actual portable dialogue substitution rules compared with original standalone render() outputs; Unreal adapter/RPC/UI not executed.",
+      "report": "Docs/dialogue_test_results.json",
+      "checks": 5639,
+      "reference_cases": 5631
+    },
+    "native_field_interaction": {
+      "passed": true,
+      "scope": "Actual production hidden-item eligibility/priority rules compared with original standalone Adventure.hidden_at outputs; Unreal authority/RPC/persistence integration not executed.",
+      "report": "Docs/field_interaction_test_results.json",
+      "checks": 4376,
+      "reference_cases": 4375
+    },
+    "native_rival_field": {
+      "passed": true,
+      "scope": "Actual portable cohort, spacing, movement-weight, travel and activity-page rules versus frozen standalone executions; Unreal runtime NOT RUN.",
+      "report": "Docs/rival_field_test_results.json",
+      "cases": 10022,
+      "reference_cases": 4623
+    },
+    "native_rival_visuals": {
+      "passed": true,
+      "scope": "Actual portable rival frame/interpolation/star rules compared with original JavaScript execution; no Unreal materials, rendering or replication execution",
+      "report": "Docs/rival_visual_test_results.json",
+      "checks": 14364
+    },
+    "native_extension_rules": {
+      "passed": true,
+      "scope": "Actual portable C++ authority/mask/bounds rules and production queue: detached copies, FIFO, overflow, causal depth across ticks, nonrecursive dispatch and teardown cancellation under UBSan; no UHT, Blueprint loading or Unreal callback execution.",
+      "report": "Docs/extension_rules_test_results.json",
+      "checks": 10125
+    },
+    "native_progression_ui": {
+      "passed": true,
+      "scope": "Shipped portable C++ UI rules, original JavaScript-derived fixtures; no UMG/Unreal execution",
+      "report": "Docs/progression_ui_test_results.json",
+      "standalone_status_cases": 72,
+      "source_learnset_next_move_cases": 21,
+      "experience_cases": 8
+    },
+    "openssl_include_isolation": {
+      "passed": true,
+      "cases": 2,
+      "report": "Docs/openssl_headers_test_results.json",
+      "scope": "Production OpenSSL wrapper against system library, UI namespace conflict reproduction, macro restoration and SHA-256 known answer under C++17/UBSan; no Unreal/Windows execution."
+    }
+  },
+  "battle_dispatch": {
+    "moves": 361,
+    "published_moves": 361,
+    "effect_ids": 198,
+    "published_effect_ids": 198
+  },
+  "capacity_settings": {
+    "player_cap_default": 100,
+    "rivals_default": 2000,
+    "rivals_max": 5000,
+    "owned_per_rival_max": 120,
+    "load_tested": false
+  },
+  "rival_persistence": {
+    "current_state_only": true,
+    "history_archives": false,
+    "records_per_shard_max": 100,
+    "shards_max": 50,
+    "shard_bytes_max": 26214400,
+    "aggregate_shard_bytes_max": 1310720000,
+    "cross_shard_atomicity": false,
+    "cross_account_and_rival_atomicity": false,
+    "activity_feed_ram_only": true,
+    "activity_feed_max_entries": 256
+  },
+  "content": {
+    "asset_files": 18642,
+    "asset_bytes": 617048118,
+    "maps": 959,
+    "source_playable_maps": 951,
+    "species": 877,
+    "moves": 361,
+    "items": 428,
+    "trainers": 1294,
+    "gyms": 16
+  },
+  "known_scope_limits": [
+    "No Unreal Editor, UHT, UBT, Windows or packaged game execution in the authoring environment.",
+    "Source map playability, species art availability and evolution-method limitations are preserved; absent artwork is not invented.",
+    "IPv4/domain/subdomain endpoints supported in source; IPv6 notation, DNS provisioning, NAT traversal and public server-directory services are not implemented.",
+    "Original SQL accounts are not automatically migrated into host-native .sav accounts.",
+    "Rival shard writes are individually bounded and replaced, but there is no single transaction across rival shards and human .sav files.",
+    "Native command targets use usernames/stable creature IDs; currency cap remains 999999999 instead of the standalone console ceiling. See Docs/ADMINISTRATION.md.",
+    "Battle keyframes use native linear interpolation, with source art and bounded event playback; frame-identical browser presentation is not claimed."
+  ],
+  "required_before_release": [
+    "UnrealHeaderTool and C++ Editor build",
+    "All thirteen native Unreal Automation tests",
+    "Native editor import, rendering, collision and audio checks",
+    "Client and dedicated server cook/package",
+    "Separate-process multiplayer and complete gameplay/UI acceptance",
+    "Native encrypted transport and account attack/failure testing",
+    "Native save failure and crash recovery injection",
+    "100-player and 5000-rival six-hour soak"
+  ],
+  "automation": {
+    "new_project_creates_builds_tests_imports_and_launches": true,
+    "native_commandlet": "NXTSetup",
+    "required_native_tests": 13,
+    "engine_execution": "NOT RUN",
+    "powershell_execution": "NOT RUN",
+    "windows_pipeline": "Tools/BuildGame.ps1",
+    "native_multiplayer_runner": "Tools/RunLiveAcceptance.ps1",
+    "live_scope": "three actual processes on loopback, real account/gameplay APIs, short smoke only",
+    "live_execution": "NOT RUN",
+    "capacity_soak_automated": false
+  },
+  "integration_fixes": [
+    "UE5.8 shared JSON keys",
+    "Reconnect cancellation and per-attempt auth callbacks",
+    "Verified account-write outcome handling",
+    "Interrupted rival expansion/shrink committed-prefix recovery",
+    "Duel battle/turn sequencing and deadlines",
+    "Owner field-state deltas and resynchronization",
+    "Map-specific actor visibility",
+    "Host movement scale and pacing replicated to clients",
+    "Native UI focus/form/target retention",
+    "Trainer held identities and duplicate move slots",
+    "Portal and post-battle encounter cooldowns",
+    "Exact absent/corrupt/unavailable account and journal existence handling",
+    "Clear cached adventure battle when restoring after a player duel",
+    "Explicit-count offline missing rival index recovery",
+    "Revoked-session admission check before world join",
+    "Keep cloned duel view during administrative account metadata updates",
+    "Trade-only cancellation for trade moderation",
+    "Fresh verified rival flush before administrative exit",
+    "Automatic requested ranking page after account index rebuild",
+    "Rendered owner revision and storage generation gate stale UI actions",
+    "Save failure preserves live world and sessions during administrative shutdown",
+    "Successful fully durable account retry clears stale persistence error"
+  ],
+  "implemented_in_0_3_0": [
+    "81 host admin commands and 21 aliases with host-local UI/console handlers",
+    "Durable host moderation, account edits and bounded batch recovery journal",
+    "Mixed human/rival rankings and per-human persistent rivalry counters",
+    "Full collection/reserve search, Bag pockets/sorts, Dex filters and atlas/guide",
+    "Chat views and local mute; saved local sound mixer",
+    "Native battle animation and feedback with bounded lifetime",
+    "Exact content/protocol matching and configurable per-peer/global auth limits"
+  ],
+  "protocol_version": 3,
+  "implemented_in_0_4_0": [
+    "Stable rival visible cohorts, spacing/occupancy, anchor roaming, bounded encounter paths and source travel/resident policies",
+    "Rival walking, interpolated lead followers, variety effects and wild-battle indicators",
+    "Full owner Adventure Journal: badges, next Gyms, counts, licences, story, objectives, reward previews and claims",
+    "EXP/next-level progress and complete paged learnsets with known, pending, upcoming and reminder states",
+    "Source contextual NPC dialogue token substitution",
+    "Authoritative contextual E interaction, public trainer/lead inspection, panel/chat/fullscreen/zoom controls",
+    "Any of the six source starters in either starting region",
+    "Starting supplies, welcome message, Alpha Atlas and remaining rival/interaction settings in Project Settings",
+    "Bounded paged current-session rival activity feed, memory only",
+    "Host-selected native C++/Blueprint extensions with five committed-outcome notification hooks"
+  ],
+  "reported_external_build": {
+    "engine": "5.8.4",
+    "version_tested": "0.4.0-native-source",
+    "result": "FAILED",
+    "reported_error_diagnostics": 42,
+    "all_reported_sites_corrected_in": "0.4.1-native-source",
+    "corrected_build_rerun": false,
+    "report": "Docs/COMPILE_FIX_0_4_1.json"
+  },
+  "implemented_in_0_4_1": [
+    "Corrected every error location in the supplied UE5.8.4 compile log",
+    "Removed related member-shadowing, float-literal, deprecated actor API and Windows header warning patterns",
+    "Added reproducible native OpenSSL include-isolation regression"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": 9,
+  "ubsan": true,
+  "scope": "Execute the live screenshot pixel policy; does not render or execute Unreal. Checks reject black, uniform sky, grayscale placeholder, tiny avatar on black and undersized images; accepts varied colored terrain. No actual UE screenshot was produced here.",
+  "sha256": {
+    "Source/PokemonNXTRuntime/Private/NXTSceneValidation.h": "39ac326333ddcebd9074d3d28c4d5e71a37a45ebac86c44112b8b7fa77418d0f",
+    "Tools/tests/test_scene_validation.cpp": "cc1ec60c3ae99f5ab9fd8d4fb6682e3a1bd2f2115e5c8d1dd39856879659165b"
+  }
+}

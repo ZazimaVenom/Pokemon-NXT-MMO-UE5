@@ -1,0 +1,1582 @@
+{
+  "cases": [
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 1,
+      "move_level": 1,
+      "expected": "Reached"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 1,
+      "move_level": 50,
+      "expected": "Upcoming"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 1,
+      "move_level": 100,
+      "expected": "Upcoming"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 50,
+      "move_level": 1,
+      "expected": "Reached"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 50,
+      "move_level": 50,
+      "expected": "Reached"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 50,
+      "move_level": 100,
+      "expected": "Upcoming"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 100,
+      "move_level": 1,
+      "expected": "Reached"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 100,
+      "move_level": 50,
+      "expected": "Reached"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": false,
+      "level": 100,
+      "move_level": 100,
+      "expected": "Reached"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 1,
+      "move_level": 1,
+      "expected": "Move Reminder"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 1,
+      "move_level": 50,
+      "expected": "Upcoming"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 1,
+      "move_level": 100,
+      "expected": "Upcoming"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 50,
+      "move_level": 1,
+      "expected": "Move Reminder"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 50,
+      "move_level": 50,
+      "expected": "Move Reminder"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 50,
+      "move_level": 100,
+      "expected": "Upcoming"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 100,
+      "move_level": 1,
+      "expected": "Move Reminder"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 100,
+      "move_level": 50,
+      "expected": "Move Reminder"
+    },
+    {
+      "known": false,
+      "pending": false,
+      "reminder": true,
+      "level": 100,
+      "move_level": 100,
+      "expected": "Move Reminder"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 1,
+      "move_level": 1,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 1,
+      "move_level": 50,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 1,
+      "move_level": 100,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 50,
+      "move_level": 1,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 50,
+      "move_level": 50,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 50,
+      "move_level": 100,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 100,
+      "move_level": 1,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 100,
+      "move_level": 50,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": false,
+      "level": 100,
+      "move_level": 100,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 1,
+      "move_level": 1,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 1,
+      "move_level": 50,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 1,
+      "move_level": 100,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 50,
+      "move_level": 1,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 50,
+      "move_level": 50,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 50,
+      "move_level": 100,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 100,
+      "move_level": 1,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 100,
+      "move_level": 50,
+      "expected": "Pending choice"
+    },
+    {
+      "known": false,
+      "pending": true,
+      "reminder": true,
+      "level": 100,
+      "move_level": 100,
+      "expected": "Pending choice"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 1,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 1,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 1,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 50,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 50,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 50,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 100,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 100,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": false,
+      "level": 100,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 1,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 1,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 1,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 50,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 50,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 50,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 100,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 100,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": false,
+      "reminder": true,
+      "level": 100,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 1,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 1,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 1,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 50,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 50,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 50,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 100,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 100,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": false,
+      "level": 100,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 1,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 1,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 1,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 50,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 50,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 50,
+      "move_level": 100,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 100,
+      "move_level": 1,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 100,
+      "move_level": 50,
+      "expected": "Known"
+    },
+    {
+      "known": true,
+      "pending": true,
+      "reminder": true,
+      "level": 100,
+      "move_level": 100,
+      "expected": "Known"
+    }
+  ],
+  "scenarios": [
+    {
+      "species": "fr_1",
+      "level": 1,
+      "entries": [
+        {
+          "level": 1,
+          "move": 33
+        },
+        {
+          "level": 4,
+          "move": 45
+        },
+        {
+          "level": 7,
+          "move": 73
+        },
+        {
+          "level": 10,
+          "move": 22
+        },
+        {
+          "level": 15,
+          "move": 77
+        },
+        {
+          "level": 15,
+          "move": 79
+        },
+        {
+          "level": 20,
+          "move": 75
+        },
+        {
+          "level": 25,
+          "move": 230
+        },
+        {
+          "level": 32,
+          "move": 74
+        },
+        {
+          "level": 39,
+          "move": 235
+        },
+        {
+          "level": 46,
+          "move": 76
+        }
+      ],
+      "known": [
+        45
+      ],
+      "pending": [
+        73,
+        22,
+        77
+      ],
+      "next": 79
+    },
+    {
+      "species": "fr_1",
+      "level": 15,
+      "entries": [
+        {
+          "level": 1,
+          "move": 33
+        },
+        {
+          "level": 4,
+          "move": 45
+        },
+        {
+          "level": 7,
+          "move": 73
+        },
+        {
+          "level": 10,
+          "move": 22
+        },
+        {
+          "level": 15,
+          "move": 77
+        },
+        {
+          "level": 15,
+          "move": 79
+        },
+        {
+          "level": 20,
+          "move": 75
+        },
+        {
+          "level": 25,
+          "move": 230
+        },
+        {
+          "level": 32,
+          "move": 74
+        },
+        {
+          "level": 39,
+          "move": 235
+        },
+        {
+          "level": 46,
+          "move": 76
+        }
+      ],
+      "known": [
+        75
+      ],
+      "pending": [
+        230,
+        74,
+        235
+      ],
+      "next": 76
+    },
+    {
+      "species": "fr_1",
+      "level": 50,
+      "entries": [
+        {
+          "level": 1,
+          "move": 33
+        },
+        {
+          "level": 4,
+          "move": 45
+        },
+        {
+          "level": 7,
+          "move": 73
+        },
+        {
+          "level": 10,
+          "move": 22
+        },
+        {
+          "level": 15,
+          "move": 77
+        },
+        {
+          "level": 15,
+          "move": 79
+        },
+        {
+          "level": 20,
+          "move": 75
+        },
+        {
+          "level": 25,
+          "move": 230
+        },
+        {
+          "level": 32,
+          "move": 74
+        },
+        {
+          "level": 39,
+          "move": 235
+        },
+        {
+          "level": 46,
+          "move": 76
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_1",
+      "level": 100,
+      "entries": [
+        {
+          "level": 1,
+          "move": 33
+        },
+        {
+          "level": 4,
+          "move": 45
+        },
+        {
+          "level": 7,
+          "move": 73
+        },
+        {
+          "level": 10,
+          "move": 22
+        },
+        {
+          "level": 15,
+          "move": 77
+        },
+        {
+          "level": 15,
+          "move": 79
+        },
+        {
+          "level": 20,
+          "move": 75
+        },
+        {
+          "level": 25,
+          "move": 230
+        },
+        {
+          "level": 32,
+          "move": 74
+        },
+        {
+          "level": 39,
+          "move": 235
+        },
+        {
+          "level": 46,
+          "move": 76
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_25",
+      "level": 1,
+      "entries": [
+        {
+          "level": 1,
+          "move": 84
+        },
+        {
+          "level": 1,
+          "move": 45
+        },
+        {
+          "level": 6,
+          "move": 39
+        },
+        {
+          "level": 8,
+          "move": 86
+        },
+        {
+          "level": 11,
+          "move": 98
+        },
+        {
+          "level": 15,
+          "move": 104
+        },
+        {
+          "level": 20,
+          "move": 21
+        },
+        {
+          "level": 26,
+          "move": 85
+        },
+        {
+          "level": 33,
+          "move": 97
+        },
+        {
+          "level": 41,
+          "move": 87
+        },
+        {
+          "level": 50,
+          "move": 113
+        }
+      ],
+      "known": [
+        39
+      ],
+      "pending": [
+        86,
+        98,
+        104
+      ],
+      "next": 21
+    },
+    {
+      "species": "fr_25",
+      "level": 15,
+      "entries": [
+        {
+          "level": 1,
+          "move": 84
+        },
+        {
+          "level": 1,
+          "move": 45
+        },
+        {
+          "level": 6,
+          "move": 39
+        },
+        {
+          "level": 8,
+          "move": 86
+        },
+        {
+          "level": 11,
+          "move": 98
+        },
+        {
+          "level": 15,
+          "move": 104
+        },
+        {
+          "level": 20,
+          "move": 21
+        },
+        {
+          "level": 26,
+          "move": 85
+        },
+        {
+          "level": 33,
+          "move": 97
+        },
+        {
+          "level": 41,
+          "move": 87
+        },
+        {
+          "level": 50,
+          "move": 113
+        }
+      ],
+      "known": [
+        21
+      ],
+      "pending": [
+        85,
+        97,
+        87
+      ],
+      "next": 113
+    },
+    {
+      "species": "fr_25",
+      "level": 50,
+      "entries": [
+        {
+          "level": 1,
+          "move": 84
+        },
+        {
+          "level": 1,
+          "move": 45
+        },
+        {
+          "level": 6,
+          "move": 39
+        },
+        {
+          "level": 8,
+          "move": 86
+        },
+        {
+          "level": 11,
+          "move": 98
+        },
+        {
+          "level": 15,
+          "move": 104
+        },
+        {
+          "level": 20,
+          "move": 21
+        },
+        {
+          "level": 26,
+          "move": 85
+        },
+        {
+          "level": 33,
+          "move": 97
+        },
+        {
+          "level": 41,
+          "move": 87
+        },
+        {
+          "level": 50,
+          "move": 113
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_25",
+      "level": 100,
+      "entries": [
+        {
+          "level": 1,
+          "move": 84
+        },
+        {
+          "level": 1,
+          "move": 45
+        },
+        {
+          "level": 6,
+          "move": 39
+        },
+        {
+          "level": 8,
+          "move": 86
+        },
+        {
+          "level": 11,
+          "move": 98
+        },
+        {
+          "level": 15,
+          "move": 104
+        },
+        {
+          "level": 20,
+          "move": 21
+        },
+        {
+          "level": 26,
+          "move": 85
+        },
+        {
+          "level": 33,
+          "move": 97
+        },
+        {
+          "level": 41,
+          "move": 87
+        },
+        {
+          "level": 50,
+          "move": 113
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_129",
+      "level": 1,
+      "entries": [
+        {
+          "level": 1,
+          "move": 150
+        },
+        {
+          "level": 15,
+          "move": 33
+        },
+        {
+          "level": 30,
+          "move": 175
+        }
+      ],
+      "known": [
+        33
+      ],
+      "pending": [
+        175
+      ],
+      "next": 0
+    },
+    {
+      "species": "fr_129",
+      "level": 15,
+      "entries": [
+        {
+          "level": 1,
+          "move": 150
+        },
+        {
+          "level": 15,
+          "move": 33
+        },
+        {
+          "level": 30,
+          "move": 175
+        }
+      ],
+      "known": [
+        175
+      ],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_129",
+      "level": 50,
+      "entries": [
+        {
+          "level": 1,
+          "move": 150
+        },
+        {
+          "level": 15,
+          "move": 33
+        },
+        {
+          "level": 30,
+          "move": 175
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_129",
+      "level": 100,
+      "entries": [
+        {
+          "level": 1,
+          "move": 150
+        },
+        {
+          "level": 15,
+          "move": 33
+        },
+        {
+          "level": 30,
+          "move": 175
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_152",
+      "level": 1,
+      "entries": [
+        {
+          "level": 1,
+          "move": 33
+        },
+        {
+          "level": 1,
+          "move": 45
+        },
+        {
+          "level": 8,
+          "move": 75
+        },
+        {
+          "level": 12,
+          "move": 115
+        },
+        {
+          "level": 15,
+          "move": 77
+        },
+        {
+          "level": 22,
+          "move": 235
+        },
+        {
+          "level": 29,
+          "move": 34
+        },
+        {
+          "level": 36,
+          "move": 113
+        },
+        {
+          "level": 43,
+          "move": 219
+        },
+        {
+          "level": 50,
+          "move": 76
+        }
+      ],
+      "known": [
+        75
+      ],
+      "pending": [
+        115,
+        77,
+        235
+      ],
+      "next": 34
+    },
+    {
+      "species": "fr_152",
+      "level": 15,
+      "entries": [
+        {
+          "level": 1,
+          "move": 33
+        },
+        {
+          "level": 1,
+          "move": 45
+        },
+        {
+          "level": 8,
+          "move": 75
+        },
+        {
+          "level": 12,
+          "move": 115
+        },
+        {
+          "level": 15,
+          "move": 77
+        },
+        {
+          "level": 22,
+          "move": 235
+        },
+        {
+          "level": 29,
+          "move": 34
+        },
+        {
+          "level": 36,
+          "move": 113
+        },
+        {
+          "level": 43,
+          "move": 219
+        },
+        {
+          "level": 50,
+          "move": 76
+        }
+      ],
+      "known": [
+        235
+      ],
+      "pending": [
+        34,
+        113,
+        219
+      ],
+      "next": 76
+    },
+    {
+      "species": "fr_152",
+      "level": 50,
+      "entries": [
+        {
+          "level": 1,
+          "move": 33
+        },
+        {
+          "level": 1,
+          "move": 45
+        },
+        {
+          "level": 8,
+          "move": 75
+        },
+        {
+          "level": 12,
+          "move": 115
+        },
+        {
+          "level": 15,
+          "move": 77
+        },
+        {
+          "level": 22,
+          "move": 235
+        },
+        {
+          "level": 29,
+          "move": 34
+        },
+        {
+          "level": 36,
+          "move": 113
+        },
+        {
+          "level": 43,
+          "move": 219
+        },
+        {
+          "level": 50,
+          "move": 76
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_152",
+      "level": 100,
+      "entries": [
+        {
+          "level": 1,
+          "move": 33
+        },
+        {
+          "level": 1,
+          "move": 45
+        },
+        {
+          "level": 8,
+          "move": 75
+        },
+        {
+          "level": 12,
+          "move": 115
+        },
+        {
+          "level": 15,
+          "move": 77
+        },
+        {
+          "level": 22,
+          "move": 235
+        },
+        {
+          "level": 29,
+          "move": 34
+        },
+        {
+          "level": 36,
+          "move": 113
+        },
+        {
+          "level": 43,
+          "move": 219
+        },
+        {
+          "level": 50,
+          "move": 76
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "fr_235",
+      "level": 1,
+      "entries": [
+        {
+          "level": 1,
+          "move": 166
+        },
+        {
+          "level": 11,
+          "move": 166
+        },
+        {
+          "level": 21,
+          "move": 166
+        },
+        {
+          "level": 31,
+          "move": 166
+        },
+        {
+          "level": 41,
+          "move": 166
+        },
+        {
+          "level": 51,
+          "move": 166
+        },
+        {
+          "level": 61,
+          "move": 166
+        },
+        {
+          "level": 71,
+          "move": 166
+        },
+        {
+          "level": 81,
+          "move": 166
+        },
+        {
+          "level": 91,
+          "move": 166
+        }
+      ],
+      "known": [
+        166
+      ],
+      "pending": [
+        166,
+        166,
+        166
+      ],
+      "next": 0
+    },
+    {
+      "species": "fr_235",
+      "level": 15,
+      "entries": [
+        {
+          "level": 1,
+          "move": 166
+        },
+        {
+          "level": 11,
+          "move": 166
+        },
+        {
+          "level": 21,
+          "move": 166
+        },
+        {
+          "level": 31,
+          "move": 166
+        },
+        {
+          "level": 41,
+          "move": 166
+        },
+        {
+          "level": 51,
+          "move": 166
+        },
+        {
+          "level": 61,
+          "move": 166
+        },
+        {
+          "level": 71,
+          "move": 166
+        },
+        {
+          "level": 81,
+          "move": 166
+        },
+        {
+          "level": 91,
+          "move": 166
+        }
+      ],
+      "known": [
+        166
+      ],
+      "pending": [
+        166,
+        166,
+        166
+      ],
+      "next": 0
+    },
+    {
+      "species": "fr_235",
+      "level": 50,
+      "entries": [
+        {
+          "level": 1,
+          "move": 166
+        },
+        {
+          "level": 11,
+          "move": 166
+        },
+        {
+          "level": 21,
+          "move": 166
+        },
+        {
+          "level": 31,
+          "move": 166
+        },
+        {
+          "level": 41,
+          "move": 166
+        },
+        {
+          "level": 51,
+          "move": 166
+        },
+        {
+          "level": 61,
+          "move": 166
+        },
+        {
+          "level": 71,
+          "move": 166
+        },
+        {
+          "level": 81,
+          "move": 166
+        },
+        {
+          "level": 91,
+          "move": 166
+        }
+      ],
+      "known": [
+        166
+      ],
+      "pending": [
+        166,
+        166,
+        166
+      ],
+      "next": 0
+    },
+    {
+      "species": "fr_235",
+      "level": 100,
+      "entries": [
+        {
+          "level": 1,
+          "move": 166
+        },
+        {
+          "level": 11,
+          "move": 166
+        },
+        {
+          "level": 21,
+          "move": 166
+        },
+        {
+          "level": 31,
+          "move": 166
+        },
+        {
+          "level": 41,
+          "move": 166
+        },
+        {
+          "level": 51,
+          "move": 166
+        },
+        {
+          "level": 61,
+          "move": 166
+        },
+        {
+          "level": 71,
+          "move": 166
+        },
+        {
+          "level": 81,
+          "move": 166
+        },
+        {
+          "level": 91,
+          "move": 166
+        }
+      ],
+      "known": [],
+      "pending": [],
+      "next": 0
+    },
+    {
+      "species": "synthetic-queue",
+      "level": 10,
+      "entries": [
+        {
+          "level": 15,
+          "move": 1
+        },
+        {
+          "level": 15,
+          "move": 2
+        },
+        {
+          "level": 18,
+          "move": 3
+        },
+        {
+          "level": 20,
+          "move": 4
+        },
+        {
+          "level": 20,
+          "move": 4
+        }
+      ],
+      "known": [
+        1
+      ],
+      "pending": [
+        1,
+        2,
+        3
+      ],
+      "next": 4
+    }
+  ],
+  "source": "Standalone v0.6.12 Client/app/app.js appendLearnset",
+  "source_sha256": "9000017eff40a0338236088637f55fe69abec409b2dcaa097ea53cfac73aedb5",
+  "learnsets_sha256": "10519b2c51f647e1d7b5c001bf8b5df876a86e8a5f44f009dac91ea451c8fd2a",
+  "source_label_expression": "known.has(entry.move)?'Known':pending.has(entry.move)?'Pending choice':entry.level>mon.level?'Upcoming':eligible.has(entry.move)?'Move Reminder':'Reached'",
+  "source_next_predicate": "m.level>mon.level&&!known.has(m.move)&&!pending.has(m.move)"
+}

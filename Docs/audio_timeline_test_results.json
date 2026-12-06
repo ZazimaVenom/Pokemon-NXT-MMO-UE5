@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "Compiled actual portable scheduling arithmetic against executed original JS; no Unreal playback/DSP/cook claim",
+  "cases": 1444,
+  "passed": 1444,
+  "scheduled_sounds": 5984,
+  "ubsan": true,
+  "header_sha256": "90366c393074f0e1ee62c76390348a0ecd08bcc5f1d04814c2fb6745d21e52e3",
+  "fixture_sha256": "ded1a55395616473a57e8f268f995510945333608556295a72f09beeec7c8a35",
+  "original_source_hashes": {
+    "audio.js": "caab75c67e5a7ec13a46dd9d3ffec9322aba60505c176ca2b50d36ac10721afa",
+    "battle_timing.js": "26004d6fbd357439d2acaec489411e4ef20be64a6c1770f7e2d4b72d342416d4"
+  },
+  "failures": []
+}

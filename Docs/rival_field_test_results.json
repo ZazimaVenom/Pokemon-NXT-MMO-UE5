@@ -1,0 +1,12 @@
+{
+  "cases": 10022,
+  "passed": true,
+  "scope": "Actual portable cohort, spacing, movement-weight, travel and activity-page rules versus frozen standalone executions; Unreal runtime NOT RUN.",
+  "reference_cases": 4623,
+  "ubsan": true,
+  "sha256": {
+    "Source/PokemonNXTRuntime/Public/NXTRivalFieldRules.h": "44a0a9acab03245b3bd80ffbd58e54abb92297b40f4888401481b0e7701f1ffe",
+    "Tools/tests/test_rival_field.cpp": "c9f790cac4aa18483d852b869e91990c906f9af5e991ef8787a78b859a64f3fc",
+    "Tools/tests/rival_field_reference.json": "f72cbbc90804f5e9f6355c66628eaf0b7fa402deb740723be4b29bf8b31f18e0"
+  }
+}

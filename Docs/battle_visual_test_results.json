@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "scope": "Actual portable battle presentation transforms/bounds with source keyframe expectations; no UMG rendering or native network widget lifecycle",
+  "checks": 61241,
+  "ubsan": true,
+  "header_sha256": "d6a3f9227900bf1da791e77a140709b1bcd7e849caf7e153f32f2e566c4ed90d"
+}

@@ -1,0 +1,48 @@
+{
+  "version": "0.4.3-world-sprites-fix",
+  "scope": "Executed portable policy/data checks; not Unreal rendering",
+  "portable_reports": {
+    "ui_rules_test_results.json": {
+      "target_regressions": 10,
+      "stale_view_regressions": 6,
+      "navigation_regressions": 10,
+      "viewport_cases": 360,
+      "passed": true,
+      "scope": "Shipped portable UI rules; UMG/Unreal not executed"
+    },
+    "scene_validation_test_results.json": {
+      "status": "PASS",
+      "checks": 9,
+      "ubsan": true,
+      "scope": "Execute the live screenshot pixel policy; does not render or execute Unreal. Checks reject black, uniform sky, grayscale placeholder, tiny avatar on black and undersized images; accepts varied colored terrain. No actual UE screenshot was produced here.",
+      "sha256": {
+        "Source/PokemonNXTRuntime/Private/NXTSceneValidation.h": "39ac326333ddcebd9074d3d28c4d5e71a37a45ebac86c44112b8b7fa77418d0f",
+        "Tools/tests/test_scene_validation.cpp": "cc1ec60c3ae99f5ab9fd8d4fb6682e3a1bd2f2115e5c8d1dd39856879659165b"
+      }
+    },
+    "world_rules_test_results.json": {
+      "status": "PASS",
+      "cases": 59832,
+      "header_sha256": "d7f357a5abf33778192338324b15977b501beca8e3564cc813faa394db9875df",
+      "source_sha256": "3177625b157c19f4c5fa0be1a69794b716264d692699d83668dd7cc27148316a",
+      "fixture_sha256": "bb68a545159914b4b387457fa112ec7789656bdc10a900781fe14f323782db11",
+      "ubsan": true,
+      "compile_warnings": "",
+      "stdout": "Compared 59832 authoritative movement cases against original source.\n",
+      "stderr": "",
+      "scope": "Compile actual native tile rules and compare immutable original-server results.\nCovers authored adjacent elevations,9-bit behaviors,Surf,cleared trees and blockers.\nDoes not execute Unreal actor replication,component rendering or the JSON adapter.\n"
+    },
+    "local_audio_test_results.json": {
+      "status": "PASS",
+      "scope": "Actual portable local mixer gain rules; no Unreal audio playback or client preference filesystem execution",
+      "cases": 514,
+      "ubsan": true,
+      "header_sha256": "a1d065cd5a6ad5d85ac11a8d7b1d1274c737517ed867b24ab97cebc069118976"
+    }
+  },
+  "asset_integrity": "All 8 Tools/test_assets.py tests passed during this update; full integrity counts in WORLD_SPRITES_STATIC_VERIFICATION.json.",
+  "unreal_compile_executed": false,
+  "unreal_runtime_executed": false,
+  "windows_repair_helper_executed": false,
+  "actual_scene_captures": []
+}

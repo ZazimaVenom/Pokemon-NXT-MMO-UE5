@@ -1,0 +1,31 @@
+{
+  "FileVersion": 3,
+  "Version": 12,
+  "VersionName": "0.5.1",
+  "FriendlyName": "Pokemon NXT",
+  "Description": "Pokémon NXT for UE 5.8. Native multiplayer, pixel-art rendering, screen-space trainer labels and a full battle interface.",
+  "Category": "Games",
+  "CreatedBy": "Pokemon NXT",
+  "EngineVersion": "5.8.0",
+  "CanContainContent": true,
+  "Installed": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "PokemonNXTRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "PokemonNXTEditor",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "Synthesis",
+      "Enabled": true
+    }
+  ]
+}

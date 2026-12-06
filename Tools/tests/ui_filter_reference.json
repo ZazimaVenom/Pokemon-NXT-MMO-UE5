@@ -1,0 +1,3727 @@
+{
+  "baseline": "0.6.12-alpha",
+  "baseline_app_sha256": "9000017eff40a0338236088637f55fe69abec409b2dcaa097ea53cfac73aedb5",
+  "baseline_itemPocket": "function itemPocket(item){const p=item.pocketName||item.pocket;if(['key-items','key',2].includes(p)||item.keyItem)return 'key';if(['poke-balls','balls',3].includes(p)||item.mechanics?.effect==='capture')return 'balls';if(['tm-hm','machines',4].includes(p)||item.mechanics?.effect==='machine')return 'machines';if(['berries',5].includes(p))return 'berries';return 'items';}",
+  "pocket_cases": [
+    {
+      "id": "pokeball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "greatball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "ultraball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "potion",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "superpotion",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "sunstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "moonstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "firestone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "thunderstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "waterstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "leafstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "kingsrock",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "metalcoat",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "upgrade",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "reapercloth",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "dubiousdisc",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "linkcable",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "razorclaw",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "electirizer",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "magmarizer",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "dragonscale",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "fairydust",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "ovalstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "protector",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "prismscale",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "shinystone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "dawnstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "duskstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "razorfang",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "squirtbottle",
+      "native": 0,
+      "alias": "",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "choicescarf",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "machobrace",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "teraorb",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "tera",
+      "expected": 1
+    },
+    {
+      "id": "zinc",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "focusband",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "antidote",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "paralyzheal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "rarecandy",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "level",
+      "expected": 1
+    },
+    {
+      "id": "escaperope",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "escape",
+      "expected": 1
+    },
+    {
+      "id": "direhit",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "direhit",
+      "expected": 1
+    },
+    {
+      "id": "maxrevive",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "revive",
+      "expected": 1
+    },
+    {
+      "id": "fullrestore",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "maxelixir",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "pp",
+      "expected": 1
+    },
+    {
+      "id": "ether",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "pp",
+      "expected": 1
+    },
+    {
+      "id": "xattack",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "diveball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "nevermeltice",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "energypowder",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "bigpearl",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "tm36",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "pearl",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "whtapricorn",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "apricorn",
+      "expected": 1
+    },
+    {
+      "id": "ppup",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "ppboost",
+      "expected": 1
+    },
+    {
+      "id": "blueflute",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "iron",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "maxpotion",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fullheal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "iceheal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "nestball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "hpup",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "tm02",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "hyperpotion",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "xspeed",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "tm12",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "masterball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "ppmax",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "ppboost",
+      "expected": 1
+    },
+    {
+      "id": "tm21",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "blackglasses",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "calcium",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "carbos",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "wishingstar",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "revive",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "revive",
+      "expected": 1
+    },
+    {
+      "id": "tm48",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "timerball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "maxrepel",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "repel",
+      "expected": 1
+    },
+    {
+      "id": "silverpowder",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "twistedspoon",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "nugget",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "elixir",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "pp",
+      "expected": 1
+    },
+    {
+      "id": "hm09",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": true,
+      "effect": "machine",
+      "expected": 2
+    },
+    {
+      "id": "guardspec",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "guardspec",
+      "expected": 1
+    },
+    {
+      "id": "tm17",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "awakening",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "pokeblockcas",
+      "native": 0,
+      "alias": "key-items",
+      "key": false,
+      "effect": "pokeblocks",
+      "expected": 2
+    },
+    {
+      "id": "coincase",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "coincase",
+      "expected": 2
+    },
+    {
+      "id": "skillcapsule",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "ability",
+      "expected": 1
+    },
+    {
+      "id": "yellowflute",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "xspecial",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "dragonshell",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "maxether",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "pp",
+      "expected": 1
+    },
+    {
+      "id": "xaccuracy",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "protein",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "luxuryball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "dragonfang",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "freshwater",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "revivalherb",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "revive",
+      "expected": 1
+    },
+    {
+      "id": "xdefend",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "repeatball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "burnheal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "poweranklet",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "superrepel",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "repel",
+      "expected": 1
+    },
+    {
+      "id": "stardust",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "rotompad",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "journal",
+      "expected": 2
+    },
+    {
+      "id": "repel",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "repel",
+      "expected": 1
+    },
+    {
+      "id": "dragonbone",
+      "native": 0,
+      "alias": "items",
+      "key": true,
+      "effect": "held",
+      "expected": 2
+    },
+    {
+      "id": "energyroot",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "smokeball",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "sacredash",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "sacredash",
+      "expected": 1
+    },
+    {
+      "id": "netball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "healpowder",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "tm01",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "roseincense",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "tm05",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "powerband",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "destinyknot",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "powerlens",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "stickybarb",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "widelens",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "cometshard",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "flameball",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "tinymushroom",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "luckyegg",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "oddincense",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "lumberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "ragecookie",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "sitrusberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "enigmastone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "pokeflute",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "pokeflute",
+      "expected": 2
+    },
+    {
+      "id": "fastball",
+      "native": 0,
+      "alias": "",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_masterball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_ultraball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_greatball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_pokeball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_safariball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_netball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_diveball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_nestball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_repeatball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_timerball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_luxuryball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_premierball",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "fr_potion",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_antidote",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_burnheal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_iceheal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_awakening",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_parlyzheal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_fullrestore",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_maxpotion",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_hyperpotion",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_superpotion",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_fullheal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_revive",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "revive",
+      "expected": 1
+    },
+    {
+      "id": "fr_maxrevive",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "revive",
+      "expected": 1
+    },
+    {
+      "id": "fr_freshwater",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_sodapop",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_lemonade",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_moomoomilk",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_energypowder",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_energyroot",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_healpowder",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_revivalherb",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "revive",
+      "expected": 1
+    },
+    {
+      "id": "fr_ether",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "pp",
+      "expected": 1
+    },
+    {
+      "id": "fr_maxether",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "pp",
+      "expected": 1
+    },
+    {
+      "id": "fr_elixir",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "pp",
+      "expected": 1
+    },
+    {
+      "id": "fr_maxelixir",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "pp",
+      "expected": 1
+    },
+    {
+      "id": "fr_lavacookie",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_blueflute",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_yellowflute",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_redflute",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_blackflute",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "encounterflute",
+      "expected": 1
+    },
+    {
+      "id": "fr_whiteflute",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "encounterflute",
+      "expected": 1
+    },
+    {
+      "id": "fr_berryjuice",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "medicine",
+      "expected": 1
+    },
+    {
+      "id": "fr_sacredash",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "sacredash",
+      "expected": 1
+    },
+    {
+      "id": "fr_shoalsalt",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_shoalshell",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_redshard",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_blueshard",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_yellowshard",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_greenshard",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_hpup",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "fr_protein",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "fr_iron",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "fr_carbos",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "fr_calcium",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "fr_rarecandy",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "level",
+      "expected": 1
+    },
+    {
+      "id": "fr_ppup",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "ppboost",
+      "expected": 1
+    },
+    {
+      "id": "fr_zinc",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "vitamin",
+      "expected": 1
+    },
+    {
+      "id": "fr_ppmax",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "ppboost",
+      "expected": 1
+    },
+    {
+      "id": "fr_guardspec",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "guardspec",
+      "expected": 1
+    },
+    {
+      "id": "fr_direhit",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "direhit",
+      "expected": 1
+    },
+    {
+      "id": "fr_xattack",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "fr_xdefend",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "fr_xspeed",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "fr_xaccuracy",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "fr_xspecial",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "xstat",
+      "expected": 1
+    },
+    {
+      "id": "fr_pokedoll",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "escape",
+      "expected": 1
+    },
+    {
+      "id": "fr_fluffytail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "escape",
+      "expected": 1
+    },
+    {
+      "id": "fr_superrepel",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "repel",
+      "expected": 1
+    },
+    {
+      "id": "fr_maxrepel",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "repel",
+      "expected": 1
+    },
+    {
+      "id": "fr_escaperope",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "escape",
+      "expected": 1
+    },
+    {
+      "id": "fr_repel",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "repel",
+      "expected": 1
+    },
+    {
+      "id": "fr_sunstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "fr_moonstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "fr_firestone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "fr_thunderstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "fr_waterstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "fr_leafstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "evolution",
+      "expected": 1
+    },
+    {
+      "id": "fr_tinymushroom",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_bigmushroom",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_pearl",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_bigpearl",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_stardust",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_starpiece",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_nugget",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_heartscale",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "valuable",
+      "expected": 1
+    },
+    {
+      "id": "fr_orangemail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_harbormail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_glittermail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_mechmail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_woodmail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_wavemail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_beadmail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_shadowmail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_tropicmail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_dreammail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_fabmail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_retromail",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "mail",
+      "expected": 1
+    },
+    {
+      "id": "fr_cheriberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_chestoberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_pechaberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_rawstberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_aspearberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_leppaberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "pp",
+      "expected": 5
+    },
+    {
+      "id": "fr_oranberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_persimberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_lumberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_sitrusberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "medicine",
+      "expected": 5
+    },
+    {
+      "id": "fr_figyberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_wikiberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_magoberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_aguavberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_iapapaberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_razzberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_blukberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_nanabberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_wepearberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_pinapberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_pomegberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_kelpsyberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_qualotberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_hondewberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_grepaberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_tamatoberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_cornnberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_magostberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_rabutaberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_nomelberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_spelonberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_pamtreberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_watmelberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_durinberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_belueberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_liechiberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_ganlonberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_salacberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_petayaberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_apicotberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_lansatberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_starfberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_enigmaberry",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "held",
+      "expected": 5
+    },
+    {
+      "id": "fr_brightpowder",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_whiteherb",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_machobrace",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_expshare",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_quickclaw",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_soothebell",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_mentalherb",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_choiceband",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_kingsrock",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_silverpowder",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_amuletcoin",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_cleansetag",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_souldew",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_deepseatooth",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_deepseascale",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_smokeball",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_everstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_focusband",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_luckyegg",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_scopelens",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_metalcoat",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_leftovers",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_dragonscale",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_lightball",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_softsand",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_hardstone",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_miracleseed",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_blackglasses",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_blackbelt",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_magnet",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_mysticwater",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_sharpbeak",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_poisonbarb",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_nevermeltice",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_spelltag",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_twistedspoon",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_charcoal",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_dragonfang",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_silkscarf",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_upgrade",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_shellbell",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_seaincense",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_laxincense",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_luckypunch",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_metalpowder",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_thickclub",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_stick",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_redscarf",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_bluescarf",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_pinkscarf",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_greenscarf",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_yellowscarf",
+      "native": 0,
+      "alias": "items",
+      "key": false,
+      "effect": "held",
+      "expected": 1
+    },
+    {
+      "id": "fr_machbike",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "bicycle",
+      "expected": 2
+    },
+    {
+      "id": "fr_coincase",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "coincase",
+      "expected": 2
+    },
+    {
+      "id": "fr_itemfinder",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "itemfinder",
+      "expected": 2
+    },
+    {
+      "id": "fr_oldrod",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "fishing",
+      "expected": 2
+    },
+    {
+      "id": "fr_goodrod",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "fishing",
+      "expected": 2
+    },
+    {
+      "id": "fr_superrod",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "fishing",
+      "expected": 2
+    },
+    {
+      "id": "fr_ssticket",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_contestpass",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_wailmerpail",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_devongoods",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_sootsack",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_basementkey",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_acrobike",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "bicycle",
+      "expected": 2
+    },
+    {
+      "id": "fr_pokeblockcase",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_letter",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_eonticket",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_redorb",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_blueorb",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_scanner",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_gogoggles",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_meteorite",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_rm1key",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_rm2key",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_rm4key",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_rm6key",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_storagekey",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_rootfossil",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "fossil",
+      "expected": 2
+    },
+    {
+      "id": "fr_clawfossil",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "fossil",
+      "expected": 2
+    },
+    {
+      "id": "fr_devonscope",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_tm01",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm02",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm03",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm04",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm05",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm06",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm07",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm08",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm09",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm10",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm11",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm12",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm13",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm14",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm15",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm16",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm17",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm18",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm19",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm20",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm21",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm22",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm23",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm24",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm25",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm26",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm27",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm28",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm29",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm30",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm31",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm32",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm33",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm34",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm35",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm36",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm37",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm38",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm39",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm40",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm41",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm42",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm43",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm44",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm45",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm46",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm47",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm48",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm49",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_tm50",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "fr_oaksparcel",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_pokeflute",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "pokeflute",
+      "expected": 2
+    },
+    {
+      "id": "fr_secretkey",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_bikevoucher",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_goldteeth",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_oldamber",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "fossil",
+      "expected": 2
+    },
+    {
+      "id": "fr_cardkey",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_liftkey",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_helixfossil",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "fossil",
+      "expected": 2
+    },
+    {
+      "id": "fr_domefossil",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "fossil",
+      "expected": 2
+    },
+    {
+      "id": "fr_silphscope",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_bicycle",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "bicycle",
+      "expected": 2
+    },
+    {
+      "id": "fr_townmap",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "journal",
+      "expected": 2
+    },
+    {
+      "id": "fr_vsseeker",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "vsseeker",
+      "expected": 2
+    },
+    {
+      "id": "fr_famechecker",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "journal",
+      "expected": 2
+    },
+    {
+      "id": "fr_tmcase",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "case",
+      "expected": 2
+    },
+    {
+      "id": "fr_berrypouch",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "case",
+      "expected": 2
+    },
+    {
+      "id": "fr_teachytv",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "journal",
+      "expected": 2
+    },
+    {
+      "id": "fr_tripass",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_rainbowpass",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_tea",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_mysticticket",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_auroraticket",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_powderjar",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "case",
+      "expected": 2
+    },
+    {
+      "id": "fr_ruby",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "fr_sapphire",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "story",
+      "expected": 2
+    },
+    {
+      "id": "numeric-0-",
+      "native": 0,
+      "alias": "",
+      "key": false,
+      "effect": "",
+      "expected": 1
+    },
+    {
+      "id": "numeric-0-capture",
+      "native": 0,
+      "alias": "",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "numeric-0-machine",
+      "native": 0,
+      "alias": "",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "numeric-1-",
+      "native": 1,
+      "alias": "",
+      "key": false,
+      "effect": "",
+      "expected": 1
+    },
+    {
+      "id": "numeric-1-capture",
+      "native": 1,
+      "alias": "",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "numeric-1-machine",
+      "native": 1,
+      "alias": "",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "numeric-2-",
+      "native": 2,
+      "alias": "",
+      "key": false,
+      "effect": "",
+      "expected": 2
+    },
+    {
+      "id": "numeric-2-capture",
+      "native": 2,
+      "alias": "",
+      "key": false,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "numeric-2-machine",
+      "native": 2,
+      "alias": "",
+      "key": false,
+      "effect": "machine",
+      "expected": 2
+    },
+    {
+      "id": "numeric-3-",
+      "native": 3,
+      "alias": "",
+      "key": false,
+      "effect": "",
+      "expected": 3
+    },
+    {
+      "id": "numeric-3-capture",
+      "native": 3,
+      "alias": "",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "numeric-3-machine",
+      "native": 3,
+      "alias": "",
+      "key": false,
+      "effect": "machine",
+      "expected": 3
+    },
+    {
+      "id": "numeric-4-",
+      "native": 4,
+      "alias": "",
+      "key": false,
+      "effect": "",
+      "expected": 4
+    },
+    {
+      "id": "numeric-4-capture",
+      "native": 4,
+      "alias": "",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "numeric-4-machine",
+      "native": 4,
+      "alias": "",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "numeric-5-",
+      "native": 5,
+      "alias": "",
+      "key": false,
+      "effect": "",
+      "expected": 5
+    },
+    {
+      "id": "numeric-5-capture",
+      "native": 5,
+      "alias": "",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "numeric-5-machine",
+      "native": 5,
+      "alias": "",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "numeric-6-",
+      "native": 6,
+      "alias": "",
+      "key": false,
+      "effect": "",
+      "expected": 1
+    },
+    {
+      "id": "numeric-6-capture",
+      "native": 6,
+      "alias": "",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "numeric-6-machine",
+      "native": 6,
+      "alias": "",
+      "key": false,
+      "effect": "machine",
+      "expected": 4
+    },
+    {
+      "id": "alias-key-items-False",
+      "native": 0,
+      "alias": "key-items",
+      "key": false,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-key-items-True",
+      "native": 0,
+      "alias": "key-items",
+      "key": true,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-key-False",
+      "native": 0,
+      "alias": "key",
+      "key": false,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-key-True",
+      "native": 0,
+      "alias": "key",
+      "key": true,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-poke-balls-False",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "alias-poke-balls-True",
+      "native": 0,
+      "alias": "poke-balls",
+      "key": true,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-balls-False",
+      "native": 0,
+      "alias": "balls",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "alias-balls-True",
+      "native": 0,
+      "alias": "balls",
+      "key": true,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-tm-hm-False",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "alias-tm-hm-True",
+      "native": 0,
+      "alias": "tm-hm",
+      "key": true,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-machines-False",
+      "native": 0,
+      "alias": "machines",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "alias-machines-True",
+      "native": 0,
+      "alias": "machines",
+      "key": true,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-berries-False",
+      "native": 0,
+      "alias": "berries",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "alias-berries-True",
+      "native": 0,
+      "alias": "berries",
+      "key": true,
+      "effect": "capture",
+      "expected": 2
+    },
+    {
+      "id": "alias-unrecognized-False",
+      "native": 0,
+      "alias": "unrecognized",
+      "key": false,
+      "effect": "capture",
+      "expected": 3
+    },
+    {
+      "id": "alias-unrecognized-True",
+      "native": 0,
+      "alias": "unrecognized",
+      "key": true,
+      "effect": "capture",
+      "expected": 2
+    }
+  ]
+}

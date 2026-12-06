@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": 4432,
+  "scope": "Actual shared C++ moderation, generation/revision guards, batch two-slot replay and intent-outcome policies under GCC/UBSan; no Unreal or native disk-fault execution.",
+  "sha256": {
+    "Source/PokemonNXTRuntime/Public/NXTHostControlPolicy.h": "f40d2b2aca4a6eb4f8056eaf948dc8567710508d26c1faece5e6c52b8d9d426a",
+    "Source/PokemonNXTRuntime/Public/NXTAccountWritePolicy.h": "7ea35f9b5747bb3487b67ad2fe84b36486064c1c2509881808c1bae18ad9a45a",
+    "Tools/tests/test_host_controls.cpp": "3d33b68625f7fe52e61609997b74140bf2568cff935ff2abead255b100ff98da"
+  }
+}

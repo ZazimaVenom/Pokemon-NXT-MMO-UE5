@@ -1,0 +1,9 @@
+{
+  "sort_modes": 3,
+  "discovery_cases": 80,
+  "passed": true,
+  "baseline_pocket_cases": 465,
+  "scope": "Actual portable C++ UI rules; source-derived pocket fixtures; no UMG/Unreal execution",
+  "source_sha256": "87c8a0851b435f9d83546c33390470f19ce3f2a5bab1a164e489880f576d6bbf",
+  "reference_sha256": "1c6ccf155b2bec96e9f89d7a61e5592084587ba74fb5032dc575d5835429de9e"
+}

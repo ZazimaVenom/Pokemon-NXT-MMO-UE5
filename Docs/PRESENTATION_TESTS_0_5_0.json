@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "scope": "Source artwork and portable layout logic only",
+  "pngs_checked": 15312,
+  "art_bounds_checked": 6451,
+  "fallback_species": [
+    "sg_942",
+    "sg_943",
+    "sg_954",
+    "sg_969",
+    "sg_971"
+  ],
+  "label_layout": "1740 placements passed across 36 DPI/viewport combinations",
+  "reports": {
+    "test_battle_framing": "25724 sprite anchor and clearance cases passed; 35840 meadow pixels verified",
+    "test_ui_rules": {
+      "target_regressions": 10,
+      "stale_view_regressions": 6,
+      "navigation_regressions": 11,
+      "battle_grid_cases": 9,
+      "viewport_cases": 360,
+      "passed": true,
+      "scope": "Shipped portable UI rules; UMG/Unreal not executed"
+    },
+    "test_battle_visual": "61241 live battle presentation pose/boundary checks passed",
+    "test_rival_visual": "14364 rival visual checks passed",
+    "test_progression_ui": {
+      "passed": true,
+      "standalone_status_cases": 72,
+      "source_learnset_next_move_cases": 21,
+      "experience_cases": 8,
+      "source_sha256": "87c8a0851b435f9d83546c33390470f19ce3f2a5bab1a164e489880f576d6bbf",
+      "reference_sha256": "8d404948bf4f45f2c82abccbb30cee8b73d91beb4754ae12524adb17d83f8bb9",
+      "scope": "Shipped portable C++ UI rules, original JavaScript-derived fixtures; no UMG/Unreal execution"
+    },
+    "test_ui_filters": {
+      "sort_modes": 3,
+      "discovery_cases": 80,
+      "passed": true,
+      "baseline_pocket_cases": 465,
+      "scope": "Actual portable C++ UI rules; source-derived pocket fixtures; no UMG/Unreal execution",
+      "source_sha256": "87c8a0851b435f9d83546c33390470f19ce3f2a5bab1a164e489880f576d6bbf",
+      "reference_sha256": "1c6ccf155b2bec96e9f89d7a61e5592084587ba74fb5032dc575d5835429de9e"
+    },
+    "check_native_contracts": "PASS: 548 declarations, 548 definitions, 89 root view member contracts; 0 issues."
+  },
+  "unreal_build_executed": false,
+  "unreal_rendering_executed": false,
+  "frame_time_measured": false
+}

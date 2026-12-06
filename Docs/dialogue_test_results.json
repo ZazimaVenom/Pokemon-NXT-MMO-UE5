@@ -1,0 +1,11 @@
+{
+  "checks": 5639,
+  "status": "PASS",
+  "scope": "Actual portable dialogue substitution rules compared with original standalone render() outputs; Unreal adapter/RPC/UI not executed.",
+  "reference_cases": 5631,
+  "sha256": {
+    "Source/PokemonNXTRuntime/Public/NXTDialogueRules.h": "24d1a8f11d2d4f724d6fd115d96b7e2bcae4651f6a20c3e260dd4476338b6772",
+    "Tools/tests/dialogue_harness.cpp": "81ba49997f92fccc2a2a4011745abb2a533e51ce9604ff675e3ac3034744da94",
+    "Tools/tests/dialogue_reference.json": "c5bb684bf9977bb779fee8d04038b23a2d907ee885ece2b08ccb27f6d0002ecd"
+  }
+}

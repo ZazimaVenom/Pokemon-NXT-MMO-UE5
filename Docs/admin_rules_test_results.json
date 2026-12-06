@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "Production portable admin parser, registry and numeric bounds with GCC/UBSan. Unreal commands and native saves NOT RUN.",
+  "checks": 1275,
+  "canonical_commands": 81,
+  "aliases": 21,
+  "sha256": {
+    "Source/PokemonNXTRuntime/Public/NXTAdminRules.h": "3cab86557b450dc8543a162cf7ab2c53cb3befb47d23b7e8cd83675d5fbb24f0",
+    "Tools/tests/test_admin_rules.cpp": "7cd67ec8343df7eccb856e78ea5f113aab95819c66a7742a0c680b78f1f3471d"
+  }
+}

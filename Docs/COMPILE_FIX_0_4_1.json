@@ -1,0 +1,352 @@
+{
+  "release": "0.4.1-native-source",
+  "reported_engine": "5.8.4",
+  "original_log_sha256": "7405933948f582a253243214348b6e1dbfbf4ebe14e394a241b5e21de7a990f0",
+  "reported_error_diagnostics": 42,
+  "status": "All reported error sites corrected in source; corrected Unreal rebuild NOT RUN",
+  "error_codes": {
+    "header_order": 1,
+    "C4458": 19,
+    "C2365": 2,
+    "C3535": 1,
+    "C2440": 1,
+    "C3536": 1,
+    "C2181": 2,
+    "C2664": 1,
+    "C2039": 1,
+    "C2672": 1,
+    "C2065": 12
+  },
+  "diagnostics": [
+    {
+      "file": "NXTJournal.cpp",
+      "reported_line": 1,
+      "code": "header_order",
+      "message": "Expected NXTJournal.h to be first header included.",
+      "source_correction": "Place NXTJournal.h first."
+    },
+    {
+      "file": "NXTAdminSubsystem.cpp",
+      "reported_line": 208,
+      "code": "C4458",
+      "message": "declaration of 'Pending' hides class member",
+      "source_correction": "Rename the local pending-move boolean so it cannot hide the subsystem Pending member."
+    },
+    {
+      "file": "ossl_typ.h",
+      "reported_line": 144,
+      "code": "C2365",
+      "message": "'UI': redefinition; previous definition was 'namespace'",
+      "source_correction": "Both authentication translation units include NXTOpenSSL.h, which scopes UI to UI_ST around all OpenSSL headers and restores caller macros."
+    },
+    {
+      "file": "ossl_typ.h",
+      "reported_line": 144,
+      "code": "C2365",
+      "message": "'UI': redefinition; previous definition was 'namespace'",
+      "source_correction": "Both authentication translation units include NXTOpenSSL.h, which scopes UI to UI_ST around all OpenSSL headers and restores caller macros."
+    },
+    {
+      "file": "NXTPlayerController.gen.cpp",
+      "reported_line": 1059,
+      "code": "C4458",
+      "message": "declaration of 'Profile' hides class member",
+      "source_correction": "Rename ClientView reflected declaration parameters to View and InBattle; UHT regenerates wrappers without hiding Profile or Battle. No generated files edited."
+    },
+    {
+      "file": "NXTPlayerController.gen.cpp",
+      "reported_line": 1059,
+      "code": "C4458",
+      "message": "declaration of 'Battle' hides class member",
+      "source_correction": "Rename ClientView reflected declaration parameters to View and InBattle; UHT regenerates wrappers without hiding Profile or Battle. No generated files edited."
+    },
+    {
+      "file": "NXTBattlePresentationWidget.cpp",
+      "reported_line": 32,
+      "code": "C4458",
+      "message": "declaration of 'Slot' hides class member",
+      "source_correction": "Use .Get() for the TObjectPtr element and nonconflicting CanvasSlot locals."
+    },
+    {
+      "file": "NXTBattlePresentationWidget.cpp",
+      "reported_line": 39,
+      "code": "C4458",
+      "message": "declaration of 'Slot' hides class member",
+      "source_correction": "Use .Get() for the TObjectPtr element and nonconflicting CanvasSlot locals."
+    },
+    {
+      "file": "NXTBattlePresentationWidget.cpp",
+      "reported_line": 97,
+      "code": "C3535",
+      "message": "cannot deduce type for 'auto *' from 'TObjectPtr<UTextBlock>'",
+      "source_correction": "Use .Get() for the TObjectPtr element and nonconflicting CanvasSlot locals."
+    },
+    {
+      "file": "NXTBattlePresentationWidget.cpp",
+      "reported_line": 97,
+      "code": "C2440",
+      "message": "'initializing': cannot convert from 'TObjectPtr<UTextBlock>' to '<error type> *'",
+      "source_correction": "Use .Get() for the TObjectPtr element and nonconflicting CanvasSlot locals."
+    },
+    {
+      "file": "NXTBattlePresentationWidget.cpp",
+      "reported_line": 99,
+      "code": "C4458",
+      "message": "declaration of 'Slot' hides class member",
+      "source_correction": "Use .Get() for the TObjectPtr element and nonconflicting CanvasSlot locals."
+    },
+    {
+      "file": "NXTBattlePresentationWidget.cpp",
+      "reported_line": 99,
+      "code": "C3536",
+      "message": "'Slot': cannot be used before it is initialized",
+      "source_correction": "Use .Get() for the TObjectPtr element and nonconflicting CanvasSlot locals."
+    },
+    {
+      "file": "NXTExtension.cpp",
+      "reported_line": 25,
+      "code": "C2181",
+      "message": "illegal else without matching if",
+      "source_correction": "Brace conditional UE_LOG statements."
+    },
+    {
+      "file": "NXTGameMode.cpp",
+      "reported_line": 23,
+      "code": "C2181",
+      "message": "illegal else without matching if",
+      "source_correction": "Brace the UE_LOG success branch and its else branch."
+    },
+    {
+      "file": "NXTFieldGameplay.cpp",
+      "reported_line": 876,
+      "code": "C2664",
+      "message": "'FString FString::Printf<int,int>(UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,int,int>,int,int)': cannot convert argument 1 from 'const wchar_t *' to 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,int,int>'",
+      "source_correction": "Use a compile-time format literal and pass Previous/Next as a string argument."
+    },
+    {
+      "file": "NXTJournal.cpp",
+      "reported_line": 86,
+      "code": "C2039",
+      "message": "'ToSharedRef': is not a member of 'TSharedRef<FJsonObject,ESPMode::ThreadSafe>'",
+      "source_correction": "Pass the MakeShared TSharedRef directly to FJsonSerializer; do not call ToSharedRef on a reference."
+    },
+    {
+      "file": "NXTJournal.cpp",
+      "reported_line": 86,
+      "code": "C2672",
+      "message": "'TJsonSerializer<FJsonSerializerPolicy_JsonObject>::Serialize': no matching overloaded function found",
+      "source_correction": "Pass the MakeShared TSharedRef directly to FJsonSerializer; do not call ToSharedRef on a reference."
+    },
+    {
+      "file": "NXTMainWidget.cpp",
+      "reported_line": 57,
+      "code": "C4458",
+      "message": "declaration of 'Padding' hides class member",
+      "source_correction": "Rename local Padding and Slot variables so inherited widget members are not hidden."
+    },
+    {
+      "file": "NXTMainWidget.cpp",
+      "reported_line": 587,
+      "code": "C4458",
+      "message": "declaration of 'Slot' hides class member",
+      "source_correction": "Rename local Padding and Slot variables so inherited widget members are not hidden."
+    },
+    {
+      "file": "NXTMainWidget.cpp",
+      "reported_line": 592,
+      "code": "C4458",
+      "message": "declaration of 'Slot' hides class member",
+      "source_correction": "Rename local Padding and Slot variables so inherited widget members are not hidden."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerPawn.cpp",
+      "reported_line": 212,
+      "code": "C2065",
+      "message": "'OutLifetimeProps': undeclared identifier",
+      "source_correction": "Use OutLifetimeProps in the signature and Super call; keep all twelve DOREPLIFETIME registrations."
+    },
+    {
+      "file": "NXTPlayerInteraction.cpp",
+      "reported_line": 39,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerInteraction.cpp",
+      "reported_line": 80,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerInteraction.cpp",
+      "reported_line": 108,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerController.cpp",
+      "reported_line": 179,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerController.cpp",
+      "reported_line": 187,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerController.cpp",
+      "reported_line": 215,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerController.cpp",
+      "reported_line": 263,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerController.cpp",
+      "reported_line": 287,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerController.cpp",
+      "reported_line": 304,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    },
+    {
+      "file": "NXTPlayerController.cpp",
+      "reported_line": 333,
+      "code": "C4458",
+      "message": "declaration of 'Pawn' hides class member",
+      "source_correction": "Rename local Pawn variables to TrainerPawn to avoid the inherited controller member."
+    }
+  ],
+  "additional_corrections": [
+    "Brace all other conditional UE_LOG calls found in the plugin",
+    "Use explicit float color literals at every logged C4305 location",
+    "Remove both native battle parameter-shadowing warnings",
+    "Use actor replication setters in place of deprecated public writes",
+    "Use Windows/WindowsHWrapper.h instead of direct PreWindowsApi/PostWindowsApi includes"
+  ],
+  "changed_source_sha256": {
+    "Source/PokemonNXTEditor/Private/PokemonNXTEditorModule.cpp": "14e8e721808f4748b1483cd6bab3c770ef737826c38291c41e7ab2d5d6bcc73c",
+    "Source/PokemonNXTRuntime/Private/NXTAccountStore.cpp": "3b21375b1f50e96b4b26e086c79c76d502b70571aa486b19eaf634637341476e",
+    "Source/PokemonNXTRuntime/Private/NXTAdminSubsystem.cpp": "224bcbea38de292e2f84359fe503d6c03292f6ddb8196b534e21b6a0c2efe585",
+    "Source/PokemonNXTRuntime/Private/NXTAuthCrypto.cpp": "1550b83316471263f8e1fae8e21bb8cb6e847c4a0b565a80ad2038c256855f1e",
+    "Source/PokemonNXTRuntime/Private/NXTAuthGate.cpp": "94cb66ad21f559c0660f7b9d8be67d623ad0be893b32c2dc1dd86b27b81f7605",
+    "Source/PokemonNXTRuntime/Private/NXTBattle.cpp": "d69f4c88e63ffb1c349e2aca2ad953d5d01555420573b2e7955eac3412dfab71",
+    "Source/PokemonNXTRuntime/Private/NXTBattlePresentationWidget.cpp": "27f9b49c8f950133943476562ac14fa990775d3c55d078db5566ae37ae60dacb",
+    "Source/PokemonNXTRuntime/Private/NXTExtension.cpp": "3c883966273f5c04608d3d88266701ba10cce2d4a79c0018076b0164006510df",
+    "Source/PokemonNXTRuntime/Private/NXTExtensionSubsystem.cpp": "2511fabee8c882d9ffb485642882a7c799d4a74e83cec7ca3a40676a5e38b2fb",
+    "Source/PokemonNXTRuntime/Private/NXTFieldGameplay.cpp": "ed73521d2f94648413f20edd6846d59fc181968580831d88a8f59680c39d6a5b",
+    "Source/PokemonNXTRuntime/Private/NXTGameMode.cpp": "2de17c9b9323a8eb7fe647880b5ab8c6eaa105d8a7ebc8aca45ed402e7a5de23",
+    "Source/PokemonNXTRuntime/Private/NXTJournal.cpp": "9b331be5ba7b06e1cb9303bdc1df138c544e104e87d9a675d08d7bf52834c03b",
+    "Source/PokemonNXTRuntime/Private/NXTMainWidget.cpp": "c9f1e37bfae5dea6546d050ecb14f42cc76c6e3c92740236faec34275976de04",
+    "Source/PokemonNXTRuntime/Private/NXTNativeBattle.cpp": "25189e026d70d75afcb1d93141e141ffbb4025f55b1c244faa2b31cef84f9e08",
+    "Source/PokemonNXTRuntime/Private/NXTOpenSSL.h": "2ff5f043794aeb529413c9e695805245635f06d131ee3f961f73a500f3ae8369",
+    "Source/PokemonNXTRuntime/Private/NXTPlayerController.cpp": "d3e5b91608dcc298280c944bc41def48c03eddccf9ac21d99d0701294c1300e7",
+    "Source/PokemonNXTRuntime/Private/NXTPlayerInteraction.cpp": "064579ba080972dab5b70bc4034435eb981477bd2f95ca6d81cb287e81c3f90c",
+    "Source/PokemonNXTRuntime/Private/NXTPlayerPawn.cpp": "9052b634e560a372d95ec9620cb9b76df83ab70c9d48ee4a55a28f13c70ebdae",
+    "Source/PokemonNXTRuntime/Private/NXTProgressionUI.cpp": "be90032395154fda149084d0424f76ff9be4a15ae8e42b579bdf7f7cce068481",
+    "Source/PokemonNXTRuntime/Private/NXTRivalActor.cpp": "000c2e9b82dcf777bb985ef9e236229c0589b1757fd323ff64da23032543118c",
+    "Source/PokemonNXTRuntime/Private/NXTRivalSubsystem.cpp": "86d8225b1d07aaf6a1ece97f5e18f9befe49bef2feab6d9351e92c1b51232b8d",
+    "Source/PokemonNXTRuntime/Public/NXTPlayerController.h": "63237964710062dffa71ca510d82e360d13fd8d9b4e7771e122f827ac99d3e4f",
+    "Source/PokemonNXTRuntime/Public/NXTPlayerPawn.h": "ac07b467fa12122ec48d08a713eb61fee9d6689e912ae83c7f82b256de1c2fe0"
+  },
+  "features_or_replication_removed": false,
+  "compiler_warnings_disabled": false,
+  "generated_cpp_edited": false,
+  "corrected_unreal_compile_executed": false
+}

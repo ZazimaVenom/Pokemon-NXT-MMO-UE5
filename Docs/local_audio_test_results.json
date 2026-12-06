@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "scope": "Actual portable local mixer gain rules; no Unreal audio playback or client preference filesystem execution",
+  "cases": 514,
+  "ubsan": true,
+  "header_sha256": "a1d065cd5a6ad5d85ac11a8d7b1d1274c737517ed867b24ab97cebc069118976"
+}

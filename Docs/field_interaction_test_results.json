@@ -1,0 +1,11 @@
+{
+  "checks": 4376,
+  "status": "PASS",
+  "scope": "Actual production hidden-item eligibility/priority rules compared with original standalone Adventure.hidden_at outputs; Unreal authority/RPC/persistence integration not executed.",
+  "reference_cases": 4375,
+  "sha256": {
+    "Source/PokemonNXTRuntime/Public/NXTFieldInteractionRules.h": "138fc4298936f40a33f7828bc80d10155c7bf127101156fe90037d774253678f",
+    "Tools/tests/field_interaction_harness.cpp": "cadc2e0df70d68035827d4c9dbba946a0fc8dcc0ceab8888898316a5b3e6be4c",
+    "Tools/tests/field_interaction_reference.json": "9f3eb5157d2c463f82389a80aa78c54a5944ecdbc316b8ecd3713a44f3723165"
+  }
+}

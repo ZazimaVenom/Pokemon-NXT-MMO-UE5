@@ -1,0 +1,26 @@
+{
+  "kind": "static_source_and_data_integrity",
+  "passed": true,
+  "source_revision_sha256": "017f78518dd1fec76e52379874c9d20d7f6d674cfbf4644a2bd5a06843ee2d82",
+  "asset_hashes_checked": true,
+  "counts": {
+    "assets_checked": 18642,
+    "asset_bytes": 617048118,
+    "importable_packages": 17678,
+    "maps_checked": 959,
+    "tiles_checked": 922845,
+    "solid_tiles_checked": 414972,
+    "playable_maps": 951,
+    "collision_rectangles": 47179,
+    "catalog_asset_references_checked": 12077,
+    "headers_checked": 62
+  },
+  "errors": [],
+  "warnings": [
+    "Static checks do not establish UHT/C++ compilation, editor import, cooking, runtime correctness, or security.",
+    "Native UE5.8 multi-process and six-hour capacity/soak acceptance remains unexecuted unless separately recorded.",
+    "Imported source collision parity does not prove per-character event, Surf, elevation, warp or NPC blocking parity."
+  ],
+  "unreal_compile_executed": false,
+  "unreal_runtime_executed": false
+}
